@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portafolio | Diego Alexander Byron Gomez</title>
+  <link rel="stylesheet" href="../assets/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-md navbar-dark sticky-top barra">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">Diego Byron</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#actividades">Actividades</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index.html">Portafolio del grupo</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="inicio" class="portada text-center">
+    <div class="container">
+      <div class="avatar mx-auto mb-3">DB</div>
+      <h1 class="display-5 fw-bold">Diego Alexander Byron Gomez</h1>
+      <p class="lead">Portafolio de actividades del semestre</p>
+      <a href="#actividades" class="btn btn-acento btn-lg">Ver mis trabajos</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre-mi" class="container py-5 text-center">
+      <h2 class="titulo">Sobre mí</h2>
+      <p class="mx-auto texto">Soy estudiante y en este portafolio reúno los trabajos que desarrollé con HTML, CSS y JavaScript. (Edita este texto con tu presentación).</p>
+    </section>
+
+    <section id="actividades" class="container pb-5">
+      <h2 class="titulo text-center">Mis actividades</h2>
+      <div class="row g-4">
+
+        <!-- ACTIVIDAD 01 (para añadir otra, copia todo este bloque) -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card h-100 tarjeta">
+            <img src="actividades/actividad01-html/img/captura.svg" class="card-img-top" alt="Captura de la actividad 01">
+            <div class="card-body d-flex flex-column">
+              <span class="etiqueta">Actividad 01 · HTML</span>
+              <h3 class="h5 card-title">Estructura básica en HTML</h3>
+              <p class="card-text">Ejemplo: describe el objetivo de la actividad y lo que desarrollaste.</p>
+              <a href="actividades/actividad01-html/index.html" class="btn btn-acento mt-auto" target="_blank" rel="noopener">Vista previa</a>
+            </div>
+          </article>
+        </div>
+        <!-- FIN ACTIVIDAD 01 -->
+
+        <!-- ACTIVIDAD 02 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card h-100 tarjeta">
+            <img src="actividades/actividad02-css/img/captura.svg" class="card-img-top" alt="Captura de la actividad 02">
+            <div class="card-body d-flex flex-column">
+              <span class="etiqueta">Actividad 02 · CSS</span>
+              <h3 class="h5 card-title">Estilos con CSS</h3>
+              <p class="card-text">Ejemplo: describe el objetivo de la actividad y lo que desarrollaste.</p>
+              <a href="actividades/actividad02-css/index.html" class="btn btn-acento mt-auto" target="_blank" rel="noopener">Vista previa</a>
+            </div>
+          </article>
+        </div>
+        <!-- FIN ACTIVIDAD 02 -->
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="barra text-center text-white py-3">
+    <small>&copy; <span id="anio">2026</span> Diego Alexander Byron Gomez</small>
+  </footer>
+
+  <script src="../assets/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

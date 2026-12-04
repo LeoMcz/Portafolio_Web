@@ -1,0 +1,41 @@
+#Div {
+    text-align: right;
+}
+#Div img{
+    display: inline-block;
+    width: 70px;
+}
+#Parrafo{
+    display: inline-block;
+}
+#Computadora img{
+    text-align: center;
+    display: inline-block;
+    width: 70px;
+}
+#Computadora p{
+    display: inline-block;
+    text-align: center;
+}
+#Celular {
+    text-align: left;
+}
+#Celular img{
+    display: inline-block;
+    width: 70px;
+}
+#Celular p{
+    display: inline-block;
+}
+#ConsolaVideojuegos{
+    text-align: center;
+}
+#ConsolaVideojuegos img{
+    text-align: center;
+    width: 70px;
+    display: inline-block;
+}
+#ConsolaVideojuegos p{
+    text-align: center;
+    display: inline-block;
+}

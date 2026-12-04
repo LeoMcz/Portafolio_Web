@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorando el universo</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Explorando el universo</h1>
+
+        <p>
+            Descubre los misterios del espacio y los planetas
+            de nuestro sistema solar.
+        </p>
+    </header>
+
+    <main>
+        <section class="tarjeta">
+            <h2>El planeta Marte</h2>
+
+            <p>
+                Marte es conocido como el planeta rojo debido
+                al óxido de hierro presente en su superficie.
+            </p>
+
+            <form name="formPlanetas">
+                <p>Selecciona un planeta:</p>
+
+                <label>
+                    <input type="radio" name="planeta"
+                           value="marte" checked>
+                    Marte
+                </label>
+
+                <label>
+                    <input type="radio" name="planeta"
+                           value="jupiter">
+                    Júpiter
+                </label>
+
+                <label>
+                    <input type="radio" name="planeta"
+                           value="saturno">
+                    Saturno
+                </label>
+
+                <label>
+                    <input type="radio" name="planeta"
+                           value="tierra">
+                    Tierra
+                </label>
+            </form>
+
+            <div class="botones">
+                <button type="button" name="btnTitulo">
+                    Cambiar título
+                </button>
+
+                <button type="button" name="btnInfo">
+                    Ver información adicional
+                </button>
+
+                <button type="button" name="btnColor">
+                    Cambiar color
+                </button>
+
+                <button type="button" name="btnRestaurar">
+                    Restaurar página
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Explorando el universo | Proyecto de JavaScript</p>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

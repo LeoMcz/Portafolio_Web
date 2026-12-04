@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es" data-bs-theme="auto">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Planes y precios de Microsoft SQL Server." />
+  <meta name="author" content="Página educativa de Microsoft SQL Server" />
+  <title>Planes y precios · Microsoft SQL Server</title>
+
+  <!-- Bootstrap local -->
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --sql-blue: #0078d4;
+      --sql-blue-dark: #005a9e;
+    }
+
+    body {
+      background-color: var(--bs-tertiary-bg);
+    }
+
+    .sql-logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 34px;
+      border-radius: 6px;
+      color: white;
+      background: var(--sql-blue);
+      font-size: .8rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .btn-primary {
+      --bs-btn-bg: var(--sql-blue);
+      --bs-btn-border-color: var(--sql-blue);
+      --bs-btn-hover-bg: var(--sql-blue-dark);
+      --bs-btn-hover-border-color: var(--sql-blue-dark);
+    }
+
+    .pricing-header {
+      max-width: 720px;
+    }
+
+    .plan-featured {
+      border-color: var(--sql-blue) !important;
+    }
+
+    .plan-featured .card-header {
+      background-color: var(--sql-blue);
+      color: white;
+    }
+
+    .price-note {
+      min-height: 3rem;
+    }
+
+    .bi {
+      vertical-align: -.125em;
+      fill: currentColor;
+    }
+
+    footer a {
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+    <symbol id="check" viewBox="0 0 16 16">
+      <path d="M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0z"></path>
+    </symbol>
+    <symbol id="cross" viewBox="0 0 16 16">
+      <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"></path>
+    </symbol>
+  </svg>
+
+  <div class="container py-3">
+    <header>
+      <div class="d-flex flex-column flex-md-row align-items-center pb-3 mb-4 border-bottom">
+        <a href="#inicio" class="d-flex align-items-center link-body-emphasis text-decoration-none">
+          <span class="sql-logo me-2" aria-hidden="true">SQL</span>
+          <span class="fs-4">Microsoft SQL Server</span>
+        </a>
+        <nav class="d-inline-flex flex-wrap mt-2 mt-md-0 ms-md-auto">
+          <a class="me-3 py-2 link-body-emphasis text-decoration-none" href="#planes">Planes</a>
+          <a class="me-3 py-2 link-body-emphasis text-decoration-none" href="#comparacion">Comparación</a>
+          <a class="me-3 py-2 link-body-emphasis text-decoration-none" href="#licencias">Licencias</a>
+          <a class="py-2 link-body-emphasis text-decoration-none" href="#recursos">Recursos</a>
+        </nav>
+      </div>
+
+      <div id="inicio" class="pricing-header p-3 pb-md-4 mx-auto text-center">
+        <h1 class="display-4 fw-normal text-body-emphasis">Planes y precios de SQL Server</h1>
+        <p class="fs-5 text-body-secondary">
+          Elige la edición de Microsoft SQL Server que se adapte a tus proyectos, desde aprendizaje
+          y desarrollo hasta soluciones empresariales.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section id="planes">
+        <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+          <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm h-100">
+              <div class="card-header py-3">
+                <h2 class="my-0 fw-normal h4">Express</h2>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title pricing-card-title">Gratis</h3>
+                <p class="text-body-secondary price-note">Para aplicaciones pequeñas, proyectos personales y aprendizaje.</p>
+                <ul class="list-unstyled mt-3 mb-4 text-start">
+                  <li class="mb-2"><svg class="bi me-2 text-success" width="16" height="16" aria-hidden="true"><use href="#check"></use></svg>Sin costo de licencia</li>
+                  <li class="mb-2"><svg class="bi me-2 text-success" width="16" height="16" aria-hidden="true"><use href="#check"></use></svg>Motor de base de datos relacional</li>
+                  <li class="mb-2"><svg class="bi me-2 text-success" width="16" height="16" aria-hidden="true"><use href="#check"></use></svg>Consultas con Transact-SQL</li>
+                  <li class="mb-2"><svg class="bi me-2 text-success" width="16" height="16" aria-hidden="true"><use href="#check"></use></svg>Herramientas de administración disponibles</li>
+                </ul>
+                <a href="https://www.microsoft.com/sql-server/sql-server-downloads" class="w-100 btn btn-lg btn-outline-primary mt-auto">Descargar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm h-100">
+              <div class="card-header py-3">
+                <h2 class="my-0 fw-normal h4">Developer</h2>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title pricing-card-title">Gratis</h3>
+                <p class="text-body-secondary price-note">Para desarrolladores que necesitan probar funcionalidades avanzadas.</p>
+                <ul class="list-unstyled mt-3 mb-4 text-start">
+                  <li class="mb-2"><svg class="bi me-2 text-success" width="16" height="16" aria-hidden="true"><use href="#check"></use></svg>Funciones de Enterprise para desarrollo</li>
+                  <li class="mb-2"><svg class="bi me-2 text-success" width="16" height="16" aria-hidden="true"><use href="#check"></use></svg>Ideal para pruebas y aprendizaje</li>
+                  <li class="mb-2"><svg class="bi me-2 text-success" width="16" height="16" aria-hidden="true"><use href="#check"></use></svg>Herramientas de desarrollo</li>
+                  <li class="mb-2"><svg class="bi me-2 text-danger" width="16" height="16" aria-hidden="true"><use href="#cross"></use></svg>No está licenciada para producción</li>
+                </ul>
+                <a href="https://www.microsoft.com/sql-server/sql-server-downloads" class="w-100 btn btn-lg btn-primary mt-auto">Obtener Developer</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm h-100 plan-featured">
+              <div class="card-header py-3 border-primary">
+                <h2 class="my-0 fw-normal h4">Enterprise</h2>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title pricing-card-title">US$ 15.123 <small class="text-body-secondary fw-normal">/ licencia</small></h3>
+                <p class="text-body-secondary price-note">Precio de referencia para SQL Server 2025 Enterprise, por paquete de 2 núcleos. El importe final puede variar según el distribuidor y el tipo de licencia.</p>
+                <ul class="list-unstyled mt-3 mb-4 text-start">
+                  <li class="mb-2"><svg class="bi me-2 text-success" width="16" height="16" aria-hidden="true"><use href="#check"></use></svg>Funciones avanzadas para empresas</li>
+                  <li class="mb-2"><svg class="bi me-2 text-success" width="16" height="16" aria-hidden="true"><use href="#check"></use></svg>Opciones avanzadas de alta disponibilidad</li>
+                  <li class="mb-2"><svg class="bi me-2 text-success" width="16" height="16" aria-hidden="true"><use href="#check"></use></svg>Escenarios de misión crítica</li>
+                  <li class="mb-2"><svg class="bi me-2 text-success" width="16" height="16" aria-hidden="true"><use href="#check"></use></svg>Licencia comercial por núcleos</li>
+                </ul>
+                <a href="https://www.microsoft.com/sql-server/sql-server-pricing" class="w-100 btn btn-lg btn-primary mt-auto">Consultar precios</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="comparacion">
+        <h2 class="display-6 text-center mb-4">Comparar ediciones</h2>
+        <div class="table-responsive">
+          <table class="table text-center align-middle">
+            <thead>
+              <tr>
+                <th scope="col" style="width: 34%"></th>
+                <th scope="col" style="width: 22%">Express</th>
+                <th scope="col" style="width: 22%">Developer</th>
+                <th scope="col" style="width: 22%">Enterprise</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="text-start">Costo de licencia</th>
+                <td>US$ 0</td><td>US$ 0</td><td>Desde US$ 15.123*</td>
+              </tr>
+              <tr>
+                <th scope="row" class="text-start">Aprendizaje y pruebas</th>
+                <td><svg class="bi text-success" width="24" height="24" role="img" aria-label="Sí"><use href="#check"></use></svg></td>
+                <td><svg class="bi text-success" width="24" height="24" role="img" aria-label="Sí"><use href="#check"></use></svg></td>
+                <td><svg class="bi text-success" width="24" height="24" role="img" aria-label="Sí"><use href="#check"></use></svg></td>
+              </tr>
+              <tr>
+                <th scope="row" class="text-start">Uso en producción</th>
+                <td><svg class="bi text-success" width="24" height="24" role="img" aria-label="Sí, con límites"><use href="#check"></use></svg></td>
+                <td><svg class="bi text-danger" width="24" height="24" role="img" aria-label="No"><use href="#cross"></use></svg></td>
+                <td><svg class="bi text-success" width="24" height="24" role="img" aria-label="Sí, con licencia"><use href="#check"></use></svg></td>
+              </tr>
+              <tr>
+                <th scope="row" class="text-start">Límites de recursos</th>
+                <td>Más restrictivos</td><td>Según el entorno</td><td>Más amplios</td>
+              </tr>
+              <tr>
+                <th scope="row" class="text-start">Funciones empresariales avanzadas</th>
+                <td>Limitadas</td><td>Para desarrollo y pruebas</td><td>Incluidas según versión</td>
+              </tr>
+              <tr>
+                <th scope="row" class="text-start">Requiere licencia comercial</th>
+                <td>No</td><td>Para producción, no permitida</td><td>Sí</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="licencias" class="mt-5">
+        <div class="alert alert-info" role="note">
+          <h2 class="h5">Importante sobre los precios</h2>
+          Los precios y condiciones pueden variar según la versión, el país, el tipo de licencia y el acuerdo comercial.
+          Express y Developer son gratuitas, pero Developer está destinada únicamente al desarrollo y las pruebas. *Precio de referencia publicado para SQL Server 2025 Enterprise por paquete de 2 núcleos; puede variar según el país, distribuidor y modalidad de licencia.
+          Consulta siempre la página oficial para confirmar los importes y condiciones vigentes.
+        </div>
+      </section>
+    </main>
+
+    <footer id="recursos" class="pt-4 my-md-5 pt-md-5 border-top">
+      <div class="row">
+        <div class="col-12 col-md">
+          <div class="d-flex align-items-center mb-2">
+            <span class="sql-logo me-2" aria-hidden="true">SQL</span>
+            <strong>Microsoft SQL Server</strong>
+          </div>
+          <small class="d-block mb-3 text-body-secondary">&copy; 2026  Diego Alexander Byron Gomez</small>
+        </div>
+        <div class="col-6 col-md">
+          <h2 class="h5">Ediciones</h2>
+          <ul class="list-unstyled text-small">
+            <li class="mb-1"><a class="link-secondary text-decoration-none" href="https://www.microsoft.com/sql-server/sql-server-downloads">SQL Server Express</a></li>
+            <li class="mb-1"><a class="link-secondary text-decoration-none" href="https://www.microsoft.com/sql-server/sql-server-downloads">SQL Server Developer</a></li>
+            <li class="mb-1"><a class="link-secondary text-decoration-none" href="https://www.microsoft.com/sql-server/sql-server-pricing">SQL Server Enterprise</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md">
+          <h2 class="h5">Recursos</h2>
+          <ul class="list-unstyled text-small">
+            <li class="mb-1"><a class="link-secondary text-decoration-none" href="https://learn.microsoft.com/sql/">Documentación oficial</a></li>
+            <li class="mb-1"><a class="link-secondary text-decoration-none" href="https://learn.microsoft.com/sql/t-sql/">Transact-SQL</a></li>
+            <li class="mb-1"><a class="link-secondary text-decoration-none" href="https://learn.microsoft.com/sql/ssms/">SQL Server Management Studio</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Bootstrap JS local: bundle incluye Popper -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

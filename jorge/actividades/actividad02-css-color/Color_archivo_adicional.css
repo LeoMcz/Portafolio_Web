@@ -1,0 +1,25 @@
+body{
+    background-color: black;
+}
+#Titulo{
+    color: cadetblue;
+    background-color: aqua;
+}
+#Subtitulo{
+    color: #00f;
+    background-color: #f00;
+}
+#Parrafo{
+    background-color: crimson;
+    color: rgb(0, 255, 0);
+}
+#Subtitulo1{
+    background-color: white;
+    color: darkorchid;
+}
+#Lista{
+    background-color: rgb(0, 0, 250);
+}
+li{
+    color: silver;
+}

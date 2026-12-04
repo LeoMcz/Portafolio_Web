@@ -1,0 +1,68 @@
+body {
+    background-color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: whitesmoke;
+    margin: 30px;
+}
+header {
+    background-color: darkgreen;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    border: 2px solid seagreen;
+}
+header h1 {
+    color: palegreen;
+}
+header p {
+    color: honeydew;
+}
+.contenido {
+    background-color: darkslategray;
+    color: whitesmoke;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid slategray;
+}
+.contenido h2 {
+    color: palegreen;
+}
+.contenido h3 {
+    color: lightgreen;
+}
+.consejos {
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+}
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 11px 15px;
+    margin: 5px;
+    border: 1px solid mediumseagreen;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+}
+button:hover {
+    background-color: seagreen;
+}
+input {
+    accent-color: mediumseagreen;
+    margin: 8px;
+}
+label {
+    color: gainsboro;
+}
+#resultado {
+    font-weight: bold;
+    color: palegreen;
+    background-color: black;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid seagreen;
+    margin-top: 15px;
+}

@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Galería de héroes y universo de Dota 2">
+    <meta name="author" content="Proyecto académico">
+    <title>Dota 2 | Heroes of the Ancient</title>
+
+    <!-- Bootstrap 5.3.8 -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+      :root {
+        --dota-red: #a92727;
+        --dota-red-hover: #851d1d;
+        --dota-gold: #c8a96b;
+        --dota-dark: #111214;
+      }
+
+      body {
+        background-color: #171819;
+      }
+
+      .navbar-dota {
+        background: #0d0e0f;
+        border-bottom: 1px solid #3a3030;
+      }
+
+      .navbar-brand {
+        letter-spacing: 1.5px;
+      }
+
+      .brand-mark {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 32px;
+        height: 32px;
+        margin-right: .5rem;
+        background: var(--dota-red);
+        color: white;
+        font-weight: 800;
+        clip-path: polygon(50% 0, 100% 22%, 88% 82%, 50% 100%, 12% 82%, 0 22%);
+      }
+
+      .hero-intro {
+        background:
+          linear-gradient(90deg, rgba(10, 10, 11, .96), rgba(10, 10, 11, .72)),
+          url("img/heroes_full.jpg") center/cover;
+        border-bottom: 1px solid #3a3030;
+      }
+
+      .hero-intro h1 {
+        color: #f3eee6;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+
+      .accent {
+        color: var(--dota-gold);
+      }
+
+      .btn-dota {
+        --bs-btn-color: #fff;
+        --bs-btn-bg: var(--dota-red);
+        --bs-btn-border-color: var(--dota-red);
+        --bs-btn-hover-color: #fff;
+        --bs-btn-hover-bg: var(--dota-red-hover);
+        --bs-btn-hover-border-color: var(--dota-red-hover);
+      }
+
+      .album-section {
+        background: #1d1e20;
+      }
+
+      .card {
+        height: 100%;
+        background: #111214;
+        border: 1px solid #393638;
+        color: #eee;
+        transition: transform .2s ease, border-color .2s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-4px);
+        border-color: var(--dota-gold);
+      }
+
+      .card-img-top {
+        width: 100%;
+        height: 225px;
+        object-fit: cover;
+        object-position: center top;
+        background: #292929;
+      }
+
+      .card-title {
+        color: var(--dota-gold);
+      }
+
+      .role-tag {
+        display: inline-block;
+        font-size: .75rem;
+        padding: .2rem .55rem;
+        border: 1px solid #65533a;
+        border-radius: 50rem;
+        color: #e5d2aa;
+      }
+
+      .dota-logo {
+        width: 32px;
+        height: 32px;
+        object-fit: contain;
+      }
+
+      footer {
+        background: #0d0e0f;
+        border-top: 1px solid #3a3030;
+      }
+
+      a {
+        text-underline-offset: 3px;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .card { transition: none; }
+        .card:hover { transform: none; }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header data-bs-theme="dark">
+      <div class="collapse text-bg-dark" id="navbarHeader">
+        <div class="container py-4">
+          <div class="row">
+            <div class="col-sm-8 col-md-7">
+              <h4 class="accent">Acerca de Dota 2</h4>
+              <p class="text-secondary mb-0">
+                Dota 2 es un videojuego competitivo de estrategia por equipos.
+                Dos equipos de cinco jugadores eligen héroes con habilidades únicas
+                y trabajan juntos para destruir el Ancestro rival.
+              </p>
+            </div>
+            <div class="col-sm-4 offset-md-1 mt-4 mt-sm-0">
+              <h4>Enlaces</h4>
+              <ul class="list-unstyled mb-0">
+                <li><a class="text-white" href="https://www.dota2.com/" target="_blank" rel="noopener noreferrer">Sitio oficial de Dota 2</a></li>
+                <li><a class="text-white" href="https://www.dota2.com/heroes" target="_blank" rel="noopener noreferrer">Todos los héroes</a></li>
+                <li><a class="text-white" href="https://store.steampowered.com/app/570/Dota_2/" target="_blank" rel="noopener noreferrer">Dota 2 en Steam</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar navbar-dark navbar-dota shadow-sm">
+        <div class="container">
+          <a href="#" class="navbar-brand d-flex align-items-center fw-bold">
+            <img src="img/dota-logo.png" alt="Logotipo de Dota 2" class="dota-logo me-2">
+            <strong>DOTA 2</strong>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarHeader" aria-controls="navbarHeader"
+            aria-expanded="false" aria-label="Abrir o cerrar el menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-intro py-5 text-center">
+        <div class="container">
+          <div class="row py-lg-5">
+            <div class="col-lg-7 col-md-9 mx-auto">
+              <p class="accent text-uppercase fw-bold mb-2">Radiant contra Dire</p>
+              <h1 class="display-4 fw-semibold">Heroes of the Ancient</h1>
+              <p class="lead text-light mt-3">
+                Forma tu equipo, domina tus habilidades y lucha por la victoria.
+                Explora algunos de los héroes más reconocidos del universo de Dota 2.
+              </p>
+              <p class="mt-4">
+                <a href="#heroes" class="btn btn-dota my-2 px-4">Explorar héroes</a>
+                <a href="https://www.dota2.com/" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline-light my-2 px-4">Sitio oficial</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="heroes" class="album-section py-5">
+        <div class="container">
+          <div class="text-center mb-4">
+            <h2 class="fw-light">Galería de <span class="accent">héroes</span></h2>
+            <p class="text-secondary">Cada héroe aporta habilidades y estrategias únicas a la batalla.</p>
+          </div>
+
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+            <div class="col">
+              <article class="card shadow-sm">
+                <img class="card-img-top" src="img/juggernaut.png" alt="Juggernaut, héroe de Dota 2" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 card-title">Juggernaut</h3>
+                  <span class="role-tag align-self-start mb-3">Carry · Daño físico</span>
+                  <p class="card-text">Un espadachín veloz que combina ataques poderosos con técnicas que lo hacen difícil de detener.</p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <a href="https://www.dota2.com/hero/juggernaut" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light">Ver héroe</a>
+                    <small class="text-secondary">Agilidad</small>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col">
+              <article class="card shadow-sm">
+                <img class="card-img-top" src="img/invoker.png" alt="Invoker, héroe de Dota 2" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 card-title">Invoker</h3>
+                  <span class="role-tag align-self-start mb-3">Mid · Hechicero</span>
+                  <p class="card-text">Un mago complejo que combina esferas para acceder a una gran variedad de hechizos y posibilidades tácticas.</p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <a href="https://www.dota2.com/hero/invoker" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light">Ver héroe</a>
+                    <small class="text-secondary">Inteligencia</small>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col">
+              <article class="card shadow-sm">
+                <img class="card-img-top" src="img/crystal_maiden.png" alt="Crystal Maiden, heroína de Dota 2" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 card-title">Crystal Maiden</h3>
+                  <span class="role-tag align-self-start mb-3">Support · Control</span>
+                  <p class="card-text">Una maga de hielo capaz de ralentizar enemigos y ayudar a sus compañeros con control y regeneración de maná.</p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <a href="https://www.dota2.com/hero/crystalmaiden" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light">Ver héroe</a>
+                    <small class="text-secondary">Inteligencia</small>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col">
+              <article class="card shadow-sm">
+                <img class="card-img-top" src="img/pudge.png" alt="Pudge, héroe de Dota 2" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 card-title">Pudge</h3>
+                  <span class="role-tag align-self-start mb-3">Tanque · Iniciador</span>
+                  <p class="card-text">El Carnicero puede cambiar el rumbo de una pelea si acierta su gancho y atrapa a un enemigo fuera de posición.</p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <a href="https://www.dota2.com/hero/pudge" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light">Ver héroe</a>
+                    <small class="text-secondary">Fuerza</small>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col">
+              <article class="card shadow-sm">
+                <img class="card-img-top" src="img/phantom_assassin.png" alt="Phantom Assassin, heroína de Dota 2" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 card-title">Phantom Assassin</h3>
+                  <span class="role-tag align-self-start mb-3">Carry · Asesina</span>
+                  <p class="card-text">Una combatiente ágil que acecha a sus objetivos y puede infligir enormes cantidades de daño en poco tiempo.</p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <a href="https://www.dota2.com/hero/phantomassassin" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light">Ver héroe</a>
+                    <small class="text-secondary">Agilidad</small>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col">
+              <article class="card shadow-sm">
+                <img class="card-img-top" src="img/axe.png" alt="Axe, héroe de Dota 2" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 card-title">Axe</h3>
+                  <span class="role-tag align-self-start mb-3">Tanque · Iniciador</span>
+                  <p class="card-text">Un guerrero que provoca a sus rivales para obligarlos a luchar y abrir oportunidades para su equipo.</p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <a href="https://www.dota2.com/hero/axe" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light">Ver héroe</a>
+                    <small class="text-secondary">Fuerza</small>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col">
+              <article class="card shadow-sm">
+                <img class="card-img-top" src="img/lina.png" alt="Lina, heroína de Dota 2" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 card-title">Lina</h3>
+                  <span class="role-tag align-self-start mb-3">Mid · Daño mágico</span>
+                  <p class="card-text">La Hechicera del Fuego utiliza llamas y energía mágica para castigar a sus enemigos desde la distancia.</p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <a href="https://www.dota2.com/hero/lina" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light">Ver héroe</a>
+                    <small class="text-secondary">Inteligencia</small>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col">
+              <article class="card shadow-sm">
+                <img class="card-img-top" src="img/sven.png" alt="Sven, héroe de Dota 2" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 card-title">Sven</h3>
+                  <span class="role-tag align-self-start mb-3">Carry · Daño físico</span>
+                  <p class="card-text">El Caballero Renegado combina resistencia, control y golpes devastadores para dominar los combates grupales.</p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <a href="https://www.dota2.com/hero/sven" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light">Ver héroe</a>
+                    <small class="text-secondary">Fuerza</small>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col">
+              <article class="card shadow-sm">
+                <img class="card-img-top" src="img/windrunner.png" alt="Windranger, heroína de Dota 2" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 card-title">Windranger</h3>
+                  <span class="role-tag align-self-start mb-3">Flexible · Control</span>
+                  <p class="card-text">Una arquera veloz que combina movilidad, precisión y habilidades para inmovilizar objetivos peligrosos.</p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <a href="https://www.dota2.com/hero/windranger" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light">Ver héroe</a>
+                    <small class="text-secondary">Universal</small>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="text-secondary py-5">
+      <div class="container">
+        <p class="float-end mb-1"><a href="#" class="link-light">Volver arriba</a></p>
+        <p class="mb-1">Estudiante: Leonardo Méndez Cruz.</p>
+        <p class="float-end mb-1"><a href="https://www.dota2.com/" class="link-light" target="_blank" rel="noopener noreferrer">Visita el sitio oficial</a>.</p>
+        <p class="mb-0">Materia: Programación Web I</p>
+      </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

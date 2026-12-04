@@ -1,0 +1,35 @@
+[href]{
+    background-color: coral;
+}
+.Titulos{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+    font-weight: bolder;
+    font-style: oblique;
+    color: crimson;
+    background-color: aquamarine;
+}
+p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+    font-style: oblique;
+    font-weight: 700;
+    color: darkcyan;
+    background-color:antiquewhite;
+}
+#Producto{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+    font-size: 12px;
+    font-style: italic;
+    font-weight: bold;
+    color:blue;
+    background-color:darkgrey;
+}
+.Producto{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 17px;
+    font-style: normal;
+    font-weight:lighter;
+    color:darkviolet;
+    background-color: darkturquoise;
+}

@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <script>
+    (function () {
+        const temaGuardado = localStorage.getItem("temaPortfolio");
+
+        if (temaGuardado === "oscuro") {
+            document.documentElement.classList.add("dark-mode");
+        }
+    })();
+    (function () {
+        const temaGuardado = localStorage.getItem("temaPortfolio");
+
+        document.documentElement.classList.toggle(
+            "dark-mode",
+            temaGuardado === "oscuro"
+        );
+    })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Portafolio profesional de Nicolás Fernández Rojas, Ingeniero de Sistemas y Desarrollador Full Stack.">
+
+    <title>Nicolás Fernández | Portafolio</title>
+
+    <!-- Bootstrap local -->
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         1. NAVEGACIÓN PRINCIPAL
+    ====================================== -->
+
+    <header class="main-header">
+
+        <nav class="navbar navbar-expand-lg portfolio-navbar">
+
+            <div class="container">
+
+                <a class="navbar-brand brand-logo" href="index.html">
+                    <span class="brand-icon">&lt;/&gt;</span>
+                    NF. PORTFOLIO
+                </a>
+
+                <button class="navbar-toggler menu-toggle"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Abrir navegación">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse"
+                    id="menuPrincipal">
+
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link active"
+                                href="index.html"
+                                aria-current="page">
+                                Inicio
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="perfil.html">
+                                Sobre mí
+                            </a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+
+                            <a class="nav-link dropdown-toggle"
+                                href="#"
+                                role="button"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Trayectoria
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+                                <li>
+                                    <a class="dropdown-item"
+                                        href="experiencia.html">
+                                        Experiencia laboral
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item"
+                                        href="formacion.html">
+                                        Formación académica
+                                    </a>
+                                </li>
+
+                            </ul>
+
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="proyectos.html">
+                                Proyectos
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="referencias.html">
+                                Referencias
+                            </a>
+                        </li>
+                        <li class="nav-item theme-toggle-item">
+                            <button type="button" id="themeToggle" class="theme-toggle"
+                                    aria-label="Activar modo oscuro" title="Cambiar tema">
+
+                                <img src="img/luna.png" class="theme-icon-light" alt="Modo claro">
+                                <img src="img/sol.png" class="theme-icon-dark" alt="Modo oscuro">
+
+                            </button>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- =====================================
+             2. PRESENTACIÓN PRINCIPAL
+        ====================================== -->
+
+        <section class="hero-section">
+
+            <div class="container">
+
+                <div class="row align-items-center g-4">
+
+                    <!-- Texto de presentación -->
+
+                    <div class="col-lg-6 hero-content">
+
+                        <span class="hero-label">
+                            ¡HOLA, SOY!
+                        </span>
+
+                        <h1 class="hero-title">
+                            Nicolás
+                            <span>Fernández Rojas</span>
+                        </h1>
+
+                        <h2 class="hero-profession">
+                            Ingeniero de Sistemas
+                            <span>|</span>
+                            Desarrollador Full Stack
+                        </h2>
+
+                        <p class="hero-description">
+
+                            Apasionado por la tecnología y el desarrollo
+                            de soluciones digitales. Cuento con ocho años
+                            de experiencia creando aplicaciones web
+                            funcionales, eficientes y orientadas a
+                            resolver necesidades reales.
+
+                        </p>
+
+                        <div class="hero-tags">
+
+                            <span class="skill-tag tag-yellow">
+                                Desarrollo Web
+                            </span>
+
+                            <span class="skill-tag tag-cyan">
+                                Bases de datos
+                            </span>
+
+                            <span class="skill-tag tag-pink">
+                                Full Stack
+                            </span>
+
+                            <span class="skill-tag tag-green">
+                                APIs
+                            </span>
+
+                        </div>
+
+                        <div class="hero-buttons">
+
+                            <a href="proyectos.html"
+                                class="brutal-button button-yellow">
+
+                                Ver mis proyectos
+                                <span class="button-icon">→</span>
+
+                            </a>
+
+                            <a href="experiencia.html"
+                                class="brutal-button button-white">
+
+                                Conocer mi trayectoria
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Fotografía del profesional -->
+
+                    <div class="col-lg-6 hero-image-container">
+
+                        <div class="hero-image-frame">
+
+                            <img
+                                src="img/nicolas-fernandez.png"
+                                alt="Retrato profesional de Nicolás Fernández Rojas"
+                                id="fotografiaPerfil"
+                                class="hero-image">
+
+                        </div>
+
+                        <div class="floating-code">
+                            &lt;/&gt;
+                        </div>
+
+                        <div class="floating-decoration decoration-one">
+                            ✦
+                        </div>
+
+                        <div class="floating-decoration decoration-two">
+                            +
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             3. ESTADÍSTICAS PROFESIONALES
+        ====================================== -->
+
+        <section class="container statistics-section">
+
+            <div class="statistics-panel">
+
+                <div class="statistic-item">
+
+                    <span class="statistic-icon">
+                        📅
+                    </span>
+
+                    <div>
+                        <h3>8+</h3>
+                        <p>Años de experiencia</p>
+                    </div>
+
+                </div>
+
+
+                <div class="statistic-item">
+
+                    <span class="statistic-icon">
+                        💻
+                    </span>
+
+                    <div>
+                        <h3>15+</h3>
+                        <p>Proyectos desarrollados</p>
+                    </div>
+
+                </div>
+
+
+                <div class="statistic-item">
+
+                    <span class="statistic-icon">
+                        ⚙️
+                    </span>
+
+                    <div>
+                        <h3>10+</h3>
+                        <p>Tecnologías utilizadas</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             4. PRESENTACIÓN PERSONAL
+        ====================================== -->
+
+        <section class="container about-section">
+
+            <div class="row align-items-center g-4">
+
+                <!-- Ilustración tecnológica -->
+
+                <div class="col-lg-3 about-illustration">
+
+                    <div class="illustration-box">
+
+                        <img
+                            src="img/desarrollo-web.png"
+                            alt="Ilustración relacionada con el desarrollo web">
+
+                    </div>
+
+                </div>
+
+
+                <!-- Descripción -->
+
+                <div class="col-lg-6 about-content">
+                    
+                    <h2 class="section-title">
+                        Transformando ideas en
+                        <span>soluciones digitales</span>
+                    </h2>
+
+                    <p>
+
+                        A lo largo de mi carrera he tenido la oportunidad
+                        de participar en diferentes proyectos de
+                        desarrollo de software, desde aplicaciones
+                        empresariales hasta plataformas web.
+
+                    </p>
+
+                    <p>
+
+                        Disfruto trabajar en equipo, aprender nuevas
+                        herramientas y encontrar soluciones que permitan
+                        mejorar los procesos mediante la tecnología.
+                        Considero que el desarrollo de software combina
+                        conocimiento técnico, creatividad y compromiso.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Acceso al perfil -->
+
+                <div class="col-lg-3 about-action">
+
+                    <a href="perfil.html"
+                        class="brutal-button button-green">
+
+                        Conoce más sobre mí
+                        <span class="button-icon">→</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             5. INFORMACIÓN DE CONTACTO
+        ====================================== -->
+
+        <section class="container contact-section">
+
+            <div class="contact-panel">
+
+                <div class="contact-heading">
+
+                    <h2>
+                        ¡Hablemos!
+                    </h2>
+
+                    <p>
+                        Puedes comunicarte conmigo mediante estos medios.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <span class="contact-icon">
+                        ✉
+                    </span>
+
+                    <div>
+                        <h3>Correo electrónico</h3>
+
+                        <a href="mailto:nicolas.fernandez@example.com">
+                            nicolas.fernandez@example.com
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <span class="contact-icon">
+                        ☎
+                    </span>
+
+                    <div>
+                        <h3>Teléfono</h3>
+
+                        <a href="tel:+59170012345">
+                            +591 700 12345
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <span class="contact-icon">
+                        📍
+                    </span>
+
+                    <div>
+                        <h3>Ubicación</h3>
+
+                        <p>
+                            Santa Cruz de la Sierra, Bolivia
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         6. PIE DE PÁGINA
+    ====================================== -->
+
+    <footer class="portfolio-footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="footer-logo">
+                NF. PORTFOLIO
+            </a>
+
+            <p>
+                Nicolás Fernández Rojas |
+                Ingeniero de Sistemas
+            </p>
+
+            <p class="footer-copyright">
+                &copy; Programación Web I - Leonardo Méndez Cruz
+            </p>
+
+        </div>
+
+    </footer>
+
+    <button id="btnVolverArriba" class="back-to-top" 
+        aria-label="Volver arriba" title="Volver arriba">
+    ↑
+    </button>
+
+
+    <!-- Bootstrap local -->
+    <script src="bootstrap/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript propio -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

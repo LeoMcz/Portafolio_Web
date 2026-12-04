@@ -1,0 +1,15 @@
+h2{
+       color:aliceblue;
+    background-color: cadetblue;
+}
+#parrafo1{
+    color:darkblue;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 15px; /*Tamaño de texto*/
+    font-style: italic; /*Cursiva*/
+    font-weight: bold; /*Negrita*/
+}
+span{
+    color:dimgrey;
+    background-color:darkturquoise;
+}

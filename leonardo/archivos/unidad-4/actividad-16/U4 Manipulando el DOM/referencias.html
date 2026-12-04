@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <script>
+    (function () {
+        const temaGuardado = localStorage.getItem("temaPortfolio");
+
+        if (temaGuardado === "oscuro") {
+            document.documentElement.classList.add("dark-mode");
+        }
+    })();
+    (function () {
+        const temaGuardado = localStorage.getItem("temaPortfolio");
+
+        document.documentElement.classList.toggle(
+            "dark-mode",
+            temaGuardado === "oscuro"
+        );
+    })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Referencias | Nicolás Fernández</title>
+
+    <!-- Bootstrap local -->
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- ==========================================
+         BARRA DE NAVEGACIÓN
+    =========================================== -->
+<header class="main-header">
+    <nav class="navbar navbar-expand-lg portfolio-navbar">
+        <div class="container">
+
+            <!-- LOGO -->
+            <a class="navbar-brand brand-logo" href="index.html">
+                <span class="brand-icon">&lt;/&gt;</span>
+                <span class="brand-text">NF. PORTFOLIO</span>
+            </a>
+
+            <!-- BOTÓN DEL MENÚ -->
+            <button class="navbar-toggler custom-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menú">
+
+                <span class="menu-lines">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+
+            </button>
+
+            <!-- ENLACES -->
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="perfil.html">Sobre mí</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle"
+                            href="#"
+                            role="button"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Trayectoria
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="dropdown-item"
+                                    href="experiencia.html">
+                                    Experiencia laboral
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item"
+                                    href="formacion.html">
+                                    Formación académica
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="proyectos.html">
+                            Proyectos
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                        aria-current="page" href="referencias.html">
+                            Referencias
+                        </a>
+                    </li>
+                    <li class="nav-item theme-toggle-item">
+                        <button type="button" id="themeToggle" class="theme-toggle"
+                                aria-label="Activar modo oscuro" title="Cambiar tema">
+
+                            <img src="img/luna.png" class="theme-icon-light" alt="Modo claro">
+                            <img src="img/sol.png" class="theme-icon-dark" alt="Modo oscuro">
+
+                        </button>
+                    </li>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+    <!-- ==========================================
+         ENCABEZADO
+    =========================================== -->
+    <header class="references-header">
+
+        <div class="container">
+
+            <div class="references-heading">
+
+                <span class="references-label">
+                    / RECOMENDACIONES PROFESIONALES
+                </span>
+
+                <h1 class="references-title">
+                    LA CONFIANZA FORMA PARTE DEL
+                    <span>TRABAJO.</span>
+                </h1>
+
+                <p class="references-description">
+                    A lo largo de mi trayectoria he tenido la oportunidad
+                    de colaborar con diferentes profesionales y equipos.
+                    Estas son algunas referencias de personas con quienes
+                    he trabajado.
+                </p>
+               
+            </div>
+            <div class="references-decoration">
+                <img
+                        src="img/referencias.png"
+                        alt="Ilustración de referencias y contactos profesionales">
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==========================================
+         RESUMEN DE REFERENCIAS
+    =========================================== -->
+    <section class="references-summary-section">
+
+        <div class="container">
+
+            <div class="references-summary-panel">
+
+                <div class="references-summary-item">
+                    <span class="summary-icon">01</span>
+
+                    <div>
+                        <strong>2</strong>
+                        <p>Referencias profesionales</p>
+                    </div>
+                </div>
+
+                <div class="references-summary-item">
+                    <span class="summary-icon">02</span>
+
+                    <div>
+                        <strong>2</strong>
+                        <p>Experiencias laborales representadas</p>
+                    </div>
+                </div>
+
+                <div class="references-summary-item">
+                    <span class="summary-icon">03</span>
+
+                    <div>
+                        <strong>8+</strong>
+                        <p>Años de trayectoria profesional</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         REFERENCIAS PROFESIONALES
+    =========================================== -->
+    <section class="professional-references-section">
+
+        <div class="container">
+
+            <div class="references-section-heading">
+
+                <span class="section-label">
+                    PERSONAS CON QUIENES HE COLABORADO
+                </span>
+
+                <h2>Referencias profesionales</h2>
+
+                <p>
+                    Profesionales que pueden brindar información sobre
+                    mi desempeño, responsabilidad y experiencia laboral.
+                </p>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <!-- Referencia 1 -->
+                <div class="col-lg-6">
+
+                    <article class="reference-card reference-yellow">
+
+                        <div class="reference-card-header">
+
+                            <div class="reference-avatar">
+                                CM
+                            </div>
+
+                            <div class="reference-person">
+                                <span class="reference-number">
+                                    REFERENCIA 01
+                                </span>
+
+                                <h3>Carlos Méndez</h3>
+
+                                <p>Gerente de Tecnología</p>
+                            </div>
+
+                            <span class="reference-quote">“</span>
+
+                        </div>
+
+
+                        <div class="reference-card-body">
+
+                            <div class="reference-company">
+                                <span>EMPRESA</span>
+                                <strong>Byte Solutions</strong>
+                            </div>
+
+                            <div class="reference-relationship">
+                                <span>RELACIÓN PROFESIONAL</span>
+                                <strong>Supervisor directo</strong>
+                            </div>
+
+                            <div class="reference-description">
+
+                                <p>
+                                    Fue mi supervisor durante mi primera
+                                    experiencia profesional como
+                                    Desarrollador Web Junior, entre
+                                    2018 y 2020.
+                                </p>
+
+                                <p>
+                                    Durante ese periodo pude desarrollar
+                                    habilidades de programación, trabajo
+                                    en equipo y resolución de problemas.
+                                </p>
+
+                            </div>
+
+                            <div class="reference-skills">
+
+                                <span>Desarrollo web</span>
+                                <span>Trabajo en equipo</span>
+                                <span>Responsabilidad</span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- Referencia 2 -->
+                <div class="col-lg-6">
+
+                    <article class="reference-card reference-cyan">
+
+                        <div class="reference-card-header">
+
+                            <div class="reference-avatar">
+                                AS
+                            </div>
+
+                            <div class="reference-person">
+                                <span class="reference-number">
+                                    REFERENCIA 02
+                                </span>
+
+                                <h3>Andrea Salvatierra</h3>
+
+                                <p>Directora de Proyectos</p>
+                            </div>
+
+                            <span class="reference-quote">“</span>
+
+                        </div>
+
+
+                        <div class="reference-card-body">
+
+                            <div class="reference-company">
+                                <span>EMPRESA</span>
+                                <strong>Innovatech Bolivia</strong>
+                            </div>
+
+                            <div class="reference-relationship">
+                                <span>RELACIÓN PROFESIONAL</span>
+                                <strong>Supervisora de proyectos</strong>
+                            </div>
+
+                            <div class="reference-description">
+
+                                <p>
+                                    Trabajamos juntos durante mi etapa
+                                    como Desarrollador Full Stack,
+                                    entre 2020 y 2023.
+                                </p>
+
+                                <p>
+                                    Participé en proyectos de desarrollo
+                                    de aplicaciones web, integración
+                                    de sistemas y gestión de bases de datos.
+                                </p>
+
+                            </div>
+
+                            <div class="reference-skills">
+
+                                <span>Desarrollo Full Stack</span>
+                                <span>Gestión de proyectos</span>
+                                <span>Comunicación</span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         VALORES PROFESIONALES
+    =========================================== -->
+    <section class="professional-values-section">
+
+        <div class="container">
+
+            <div class="references-section-heading">
+
+                <span class="section-label">
+                    MI FORMA DE TRABAJAR
+                </span>
+
+                <h2>Principios profesionales</h2>
+
+                <p>
+                    Considero que una buena trayectoria profesional
+                    también se construye a partir de la forma en que
+                    trabajamos con los demás.
+                </p>
+
+            </div>
+
+
+            <div class="professional-values-grid">
+
+                <article class="professional-value value-pink">
+
+                    <span class="value-number">01</span>
+
+                    <h3>Compromiso</h3>
+
+                    <p>
+                        Cumplir con las responsabilidades y mantener
+                        una actitud constante frente a cada desafío.
+                    </p>
+
+                </article>
+
+
+                <article class="professional-value value-green">
+
+                    <span class="value-number">02</span>
+
+                    <h3>Colaboración</h3>
+
+                    <p>
+                        Compartir conocimientos y trabajar en equipo
+                        para alcanzar objetivos comunes.
+                    </p>
+
+                </article>
+
+
+                <article class="professional-value value-violet">
+
+                    <span class="value-number">03</span>
+
+                    <h3>Aprendizaje</h3>
+
+                    <p>
+                        Mantener una actitud de mejora continua
+                        y adaptación a nuevas tecnologías.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         DISPONIBILIDAD DE REFERENCIAS
+    =========================================== -->
+    <section class="reference-contact-section">
+
+        <div class="container">
+
+            <div class="reference-contact-panel">
+
+                <div class="reference-contact-content">
+
+                    <span class="section-label">
+                        INFORMACIÓN ADICIONAL
+                    </span>
+
+                    <h2>
+                        ¿Necesitas más información
+                        <span>sobre mi experiencia?</span>
+                    </h2>
+
+                    <p>
+                        Para consultas profesionales, puedes comunicarte
+                        conmigo mediante los siguientes canales.
+                    </p>
+
+                    <a href="index.html#contacto"
+                        class="brutal-button button-yellow">
+                        Ir a contacto
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+                <div class="reference-contact-decoration">
+                    <span>@</span>
+                    <p>Conectemos</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         PIE DE PÁGINA
+    =========================================== -->
+    <footer class="portfolio-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <a href="index.html" class="footer-logo">
+                    NF<span>.</span>
+                </a>
+
+                <p>
+                    Diseñando y desarrollando soluciones digitales.
+                </p>
+
+                <span class="footer-copy">
+                    © Programación Web I - Leonardo Méndez Cruz
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <button id="btnVolverArriba" class="back-to-top" 
+        aria-label="Volver arriba" title="Volver arriba">
+    ↑
+    </button>
+
+    <!-- Bootstrap y JavaScript propio -->
+    <script src="bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

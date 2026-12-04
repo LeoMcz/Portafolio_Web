@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <script>
+    (function () {
+        const temaGuardado = localStorage.getItem("temaPortfolio");
+
+        if (temaGuardado === "oscuro") {
+            document.documentElement.classList.add("dark-mode");
+        }
+    })();
+    (function () {
+        const temaGuardado = localStorage.getItem("temaPortfolio");
+
+        document.documentElement.classList.toggle(
+            "dark-mode",
+            temaGuardado === "oscuro"
+        );
+    })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos | Nicolás Fernández</title>
+
+    <!-- Bootstrap local -->
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- ==========================================
+         BARRA DE NAVEGACIÓN
+    =========================================== -->
+
+  <header class="main-header">
+    <nav class="navbar navbar-expand-lg portfolio-navbar">
+        <div class="container">
+
+            <!-- LOGO -->
+            <a class="navbar-brand brand-logo" href="index.html">
+                <span class="brand-icon">&lt;/&gt;</span>
+                <span class="brand-text">NF. PORTFOLIO</span>
+            </a>
+
+            <!-- BOTÓN DEL MENÚ -->
+            <button class="navbar-toggler custom-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menú">
+
+                <span class="menu-lines">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+
+            </button>
+
+            <!-- ENLACES -->
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="perfil.html">Sobre mí</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle"
+                            href="#"
+                            role="button"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Trayectoria
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="dropdown-item"
+                                    href="experiencia.html">
+                                    Experiencia laboral
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item"
+                                    href="formacion.html">
+                                    Formación académica
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                        aria-current="page"
+                        href="proyectos.html">
+                            Proyectos
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="referencias.html">
+                            Referencias
+                        </a>
+                    </li>
+                    <li class="nav-item theme-toggle-item">
+                        <button type="button" id="themeToggle" class="theme-toggle"
+                                aria-label="Activar modo oscuro" title="Cambiar tema">
+
+                            <img src="img/luna.png" class="theme-icon-light" alt="Modo claro">
+                            <img src="img/sol.png" class="theme-icon-dark" alt="Modo oscuro">
+
+                        </button>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+
+    <!-- ==========================================
+         ENCABEZADO DE PROYECTOS
+    =========================================== -->
+    <header class="projects-header">
+        <div class="container">
+
+            <div class="projects-heading">
+                <span class="projects-label">
+                    / TRABAJOS REALIZADOS
+                </span>
+
+                <h1 class="projects-title">
+                    IDEAS QUE SE TRANSFORMAN
+                    <span>EN PROYECTOS.</span>
+                </h1>
+
+                <p class="projects-description">
+                    Una selección de soluciones digitales desarrolladas
+                    durante mi trayectoria profesional, utilizando
+                    diferentes tecnologías y herramientas.
+                </p>
+
+                <div class="projects-decoration">
+                    <img
+                        src="img/proyectos.png"
+                        alt="Ilustración de proyectos y desarrollo de software">
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- ==========================================
+         PROYECTO DESTACADO
+    =========================================== -->
+    <section class="featured-project-section">
+        <div class="container">
+
+            <div class="projects-section-heading">
+                <span class="section-label">PROYECTO DESTACADO</span>
+                <h2>Una solución para cada necesidad</h2>
+            </div>
+
+            <article class="featured-project-card">
+
+                <div class="featured-project-visual">
+                    <img src="img/stockmanager.png"
+                        alt="Interfaz del sistema StockManager"
+                        class="project-image">
+
+                    <span class="featured-number">01</span>
+                </div>
+
+                <div class="featured-project-content">
+
+                    <span class="project-category">
+                        SISTEMA DE GESTIÓN
+                    </span>
+
+                    <h3>StockManager</h3>
+
+                    <p>
+                        Sistema web diseñado para facilitar el control
+                        de inventarios de pequeños y medianos negocios.
+                        Permite registrar productos, controlar existencias
+                        y consultar movimientos de almacén.
+                    </p>
+
+                    <h4>Funciones principales</h4>
+
+                    <ul class="project-feature-list">
+                        <li>Registro y administración de productos.</li>
+                        <li>Control de entradas y salidas.</li>
+                        <li>Alertas de productos con bajo stock.</li>
+                        <li>Consulta del historial de movimientos.</li>
+                    </ul>
+
+                    <div class="project-technologies">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                    </div>
+
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         GALERÍA DE PROYECTOS
+    =========================================== -->
+    <section class="projects-gallery-section">
+        <div class="container">
+
+            <div class="projects-section-heading">
+                <span class="section-label">OTROS PROYECTOS</span>
+                <h2>Más soluciones desarrolladas</h2>
+                <p>
+                    Cada proyecto representa una oportunidad para
+                    aplicar conocimientos y resolver problemas.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Proyecto 2 -->
+                <div class="col-lg-6">
+
+                    <article class="project-card project-card-cyan">
+
+                        <div class="project-card-visual">
+                            <img src="img/educonnect.png"
+                                alt="Interfaz de la plataforma EduConnect"
+                                class="project-image">
+
+                            <span class="project-card-number">02</span>
+                        </div>
+
+                        <div class="project-card-content">
+
+                            <span class="project-category">
+                                PLATAFORMA EDUCATIVA
+                            </span>
+
+                            <h3>EduConnect</h3>
+
+                            <p>
+                                Plataforma web que permite organizar
+                                cursos, consultar materiales educativos
+                                y facilitar la comunicación entre
+                                estudiantes y docentes.
+                            </p>
+
+                            <ul class="project-feature-list">
+                                <li>Organización de cursos.</li>
+                                <li>Consulta de recursos educativos.</li>
+                                <li>Gestión de usuarios.</li>
+                            </ul>
+
+                            <div class="project-technologies">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Bootstrap</span>
+                                <span>MySQL</span>
+                            </div>
+
+                        </div>
+                    </article>
+
+                </div>
+
+
+                <!-- Proyecto 3 -->
+                <div class="col-lg-6">
+
+                    <article class="project-card project-card-pink">
+
+                        <div class="project-card-visual">
+                            <img src="img/dataview.png"
+                                alt="Dashboard de estadísticas DataView"
+                                class="project-image">
+
+                            <span class="project-card-number">03</span>
+                        </div>
+
+                        <div class="project-card-content">
+
+                            <span class="project-category">
+                                DASHBOARD DE DATOS
+                            </span>
+
+                            <h3>DataView</h3>
+
+                            <p>
+                                Aplicación web orientada a la visualización
+                                de indicadores y reportes estadísticos,
+                                permitiendo interpretar información
+                                mediante gráficos y paneles.
+                            </p>
+
+                            <ul class="project-feature-list">
+                                <li>Visualización de indicadores.</li>
+                                <li>Generación de reportes.</li>
+                                <li>Representación gráfica de datos.</li>
+                            </ul>
+
+                            <div class="project-technologies">
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>Chart.js</span>
+                            </div>
+
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         TABLA COMPARATIVA
+    =========================================== -->
+    <section class="projects-comparison-section">
+        <div class="container">
+
+            <div class="projects-section-heading">
+                <span class="section-label">RESUMEN TÉCNICO</span>
+                <h2>Comparación de proyectos</h2>
+                <p>
+                    Tecnologías utilizadas y propósito de cada solución.
+                </p>
+            </div>
+
+            <div class="table-responsive projects-table-container">
+
+                <table class="table projects-table align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>Proyecto</th>
+                            <th>Tipo</th>
+                            <th>Tecnologías principales</th>
+                            <th>Objetivo</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td><strong>StockManager</strong></td>
+                            <td>Sistema de gestión</td>
+                            <td>PHP, JavaScript, MySQL</td>
+                            <td>Control de inventarios</td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>EduConnect</strong></td>
+                            <td>Plataforma educativa</td>
+                            <td>Bootstrap, JavaScript, MySQL</td>
+                            <td>Gestión de cursos</td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>DataView</strong></td>
+                            <td>Dashboard</td>
+                            <td>JavaScript, PHP, Chart.js</td>
+                            <td>Análisis de información</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         CIERRE
+    =========================================== -->
+    <section class="projects-closing-section">
+        <div class="container">
+
+            <div class="projects-closing-panel">
+
+                <span class="section-label">
+                    ¿QUÉ SIGUE?
+                </span>
+
+                <h2>
+                    Siempre hay una nueva idea
+                    <span>por desarrollar.</span>
+                </h2>
+
+                <p>
+                    Me interesa seguir aprendiendo, experimentar con
+                    nuevas tecnologías y participar en proyectos
+                    que generen soluciones útiles.
+                </p>
+
+                <a href="referencias.html" class="brutal-button button-yellow">
+                    Conocer mis referencias
+                    <span>→</span>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         PIE DE PÁGINA
+    =========================================== -->
+    <footer class="portfolio-footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <a href="index.html" class="footer-logo">
+                    NF<span>.</span>
+                </a>
+
+                <p>
+                    Diseñando y desarrollando soluciones digitales.
+                </p>
+
+                <span class="footer-copy">
+                    © Programación Web I - Leonardo Méndez Cruz
+                </span>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <button id="btnVolverArriba" class="back-to-top" 
+        aria-label="Volver arriba" title="Volver arriba">
+    ↑
+    </button>
+
+    <!-- Bootstrap y JavaScript propio -->
+    <script src="bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+PORTAFOLIO INDIVIDUAL - LEONARDO MÉNDEZ CRUZ
+Programación Web I
+
+CONTENIDO
+- index.html: página principal del portafolio.
+- actividad.html: plantilla de detalle para las 20 actividades.
+- css/portfolio.css: estilos generales.
+- js/actividades.js: datos y rutas de las actividades.
+- js/portfolio.js: filtros, pestañas, buscador y menú móvil.
+- js/actividad.js: vista previa y recursos de cada actividad.
+- archivos/: entregas originales copiadas y agrupadas por unidad.
+
+CÓMO ABRIR
+1. Extrae toda la carpeta Portafolio_Leonardo.
+2. Abre la carpeta en Visual Studio Code.
+3. Recomendado: inicia un servidor local con la extensión Live Server y abre index.html.
+4. También puedes abrir index.html directamente, pero algunos navegadores pueden limitar recursos locales o iframes.
+
+IMPORTANTE
+- Se conservaron las carpetas y recursos de cada actividad para mantener las rutas internas.
+- La actividad 15 tenía el archivo index.hml; se conservó y se añadió una copia index.html para permitir su vista previa.
+- Los enlaces externos se extraen de los archivos TXT originales.
+- Los documentos PDF se muestran con el visor integrado del navegador.
+- El diseño usa Google Fonts; si no hay conexión, se aplican fuentes de respaldo.
+
+Para integrar en el repositorio grupal, copia la carpeta leonardo completa dentro de la raíz del repositorio y sube los cambios a tu rama.

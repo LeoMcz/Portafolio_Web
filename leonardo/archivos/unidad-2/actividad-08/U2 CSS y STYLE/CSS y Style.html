@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /*Reglas CSS aquí
+        Utilizamos SELECTORES*/
+        p {
+            color: cadetblue;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 10px;
+        }
+        ul{
+            background-color: aqua;
+        }
+        /*Selector por identificador (ID)*/
+        #Frase{
+            color: white;
+            background-color: deeppink;
+        }
+        #Autor_1{
+            color:thistle;
+        }
+        .Frase{
+            background-color: burlywood;
+        }
+        /*Selector por atributo*/
+        [href]{
+            color: darkgoldenrod;
+            background-color: black;
+        }
+        [href = ""]{
+            background-color: blue;
+        }
+        [href = "https://www.youtube.com/"]{
+            background-color: azure;
+        }
+        [href* = ""]{
+            background: red;
+        }
+        #Frase_1{
+            color: aqua;
+            background-color: brown;
+        }
+        #Frase_2{
+            color: darkgoldenrod;
+            background-color: chartreuse;
+        }
+        #Frase_3{
+            color: aliceblue;
+            background-color: black;
+        }
+        .Frase_4{
+            color:darkslategrey ;
+            background-color: aliceblue;
+        }
+        .Frase_5{
+            color: greenyellow;
+            background-color: brown;    
+        }
+        .Frase_6{
+            color: beige;
+            background-color: blueviolet;
+        }
+        #Leng_1{
+            color:aqua;
+            background-color: black;
+        }
+        #Leng_2{
+            color: chartreuse;
+            background-color: blue;
+        }
+        #Leng_3{
+            color: darkslategray;
+            background-color: hotpink;
+        }
+        #Leng_4{
+            color:burlywood ;
+            background-color: black;
+        }
+        #Leng_5{
+            color: darksalmon;
+            background-color: aqua;
+        }
+        .Leng_6{
+            color: greenyellow;
+            background-color: brown;
+        }
+        .Leng_7{
+            color: beige;
+            background-color: darkslateblue;
+        }
+        .Leng_8{
+            color:dodgerblue;
+            background-color:aqua;
+        }
+        .Leng_9{
+            color: goldenrod;
+            background-color: darkslategray;
+        }
+        .Leng_10{
+            color: darkorange;
+            background-color: fuchsia;
+        }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <!--Practicas con CSS-->
+    <!--1: Usanto atributo Style-->
+    <!--2: Usanto etiqueta Style-->
+    <!--Reglas
+        color: red; (Color de Texto)
+        background: blue; (Color de Fondo)
+    -->
+    <h2 style="color: red; background-color: aquamarine;"">Formas para incorporar CSS en el HTML - Frases Celebres</h2>
+    <p style="color: darkblue; background-color: beige;">
+        "Planifica tu trabajo y luego trabaja sobre tu plan."
+    </p>
+    <p>
+        "Un par de ojos bien entrenados son tan buenos como una docena de ojos inexpertos."
+    </p>
+    <ul>
+        <li id="Autor_1">Baden Powell</li>
+        <li>BP</li>
+    </ul>
+    <p id="Frase">
+        "Es arriesgado ordenar a un niño que no haga algo; se abre de inmediato en él la aventura de hacerlo."
+    </p>
+    <p class="Frase">
+        "Aquello que más vale la pena es tratar de poner felicidad en la vida de los demás."
+    </p>
+    <a href="https://www.lifeder.com/frases-de-robert-baden-powell/">Buscar Frases</a>
+    <a href="https://www.youtube.com/">Ver videos</a>
+    <a href="" target="_blank">Inscribirse</a>
+    <!--Agregar 6 frases célebres, seleccionar por id y clases-->
+    <p id="Frase_1">
+        "La felicidad está abierta a todos, ya que cuando se construye desde abajo, consiste simplemente en estar contento con lo que se tiene y hacer todo lo posible para otras personas."
+    </p>
+    <p id="Frase_2">
+        "La corrección de malos hábitos no puede hacerse mediante la prohibición o el castigo."
+    </p>
+    <p id="Frase_3">
+        "Nunca fracasamos cuando tratamos de cumplir con nuestro deber; siempre fallamos cuando no hacemos lo posible para cumplirlo."
+    </p>
+    <p class="Frase_4">
+        "De la vida hay que aprender y a la muerte no hay que temer."
+    </p>
+    <p  class="Frase_5">
+        "Nadie puede pasar a través de la vida, más de lo que puede pasar a través de un campo, sin dejar pistas detrás, y esas pistas a menudo pueden ser útiles para los que vienen detrás de ti en la búsqueda de su camino."
+    </p>
+    <p class="Frase_6">
+        "Aquello que más vale la pena es tratar de poner felicidad en la vida de los demás."
+    </p>
+    <!--Crear una lista de lenguajes de programación (10), pintar cada lenguaje seleccionando por id y clases-->
+    <ol>
+        <li id="Leng_1">C++</li>
+        <li id="Leng_2">Java</li>
+        <li id="Leng_3">Python</li>
+        <li id="Leng_4">C#</li>
+        <li id="Leng_5">Pascal</li>
+        <li class="Leng_6">Visual Basic</li>
+        <li class="Leng_7">PHP</li>
+        <li class="Leng_8">Perl</li>
+        <li class="Leng_9">Prolog</li>
+        <li class="Leng_10">C</li>
+    </ol>   
+</body>
+</html>

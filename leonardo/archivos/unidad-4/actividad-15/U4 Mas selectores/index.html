@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex | Selectores JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="encabezado">
+        <div class="barra-superior">
+            <span class="indicador"></span>
+            <span>POKÉDEX DIGITAL</span>
+            <span class="version">EDICIÓN WEB</span>
+        </div>
+
+        <div class="portada">
+            <div class="portada-texto">
+                <p class="etiqueta">PROYECTO DE DESARROLLO WEB</p>
+                <h1 id="tituloPrincipal">Mi Pokédex</h1>
+                <p>Explora los Pokémon y descubre cómo funciona
+                   JavaScript al seleccionar elementos HTML.</p>
+                <button id="btnTitulo" class="boton boton-amarillo">
+                    Cambiar título
+                </button>
+            </div>
+
+            <div class="pokeball-decorativa" aria-hidden="true">
+                <div class="centro-pokeball"></div>
+            </div>
+        </div>
+
+        <nav class="navegacion">
+            <a href="#identificador">Por ID</a>
+            <a href="#clase">Por clase</a>
+            <a href="#etiqueta">Por etiqueta</a>
+            <a href="#nombre">Por nombre</a>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- SELECTOR 1: getElementById() -->
+        <section class="seccion" id="identificador">
+            <div class="titulo-seccion">
+                <span class="numero">01</span>
+                <div>
+                    <h2>Identificador único</h2>
+                    <p>Selector getElementById()</p>
+                </div>
+            </div>
+
+            <div class="panel">
+                <p id="descripcion">
+                    Esta descripción cambiará al pulsar el botón.
+                </p>
+                <button id="btnDescripcion" class="boton">
+                    Actualizar descripción
+                </button>
+            </div>
+        </section>
+
+        <!-- SELECTOR 2: getElementsByClassName() -->
+        <section class="seccion" id="clase">
+            <div class="titulo-seccion">
+                <span class="numero">02</span>
+                <div>
+                    <h2>Equipo Pokémon</h2>
+                    <p>Selector getElementsByClassName()</p>
+                </div>
+            </div>
+
+            <p class="introduccion">
+                Selecciona las tarjetas por su clase y cambia
+                el estilo de todos los Pokémon al mismo tiempo.
+            </p>
+
+            <div class="tarjetas">
+                <article class="tarjeta pokemon">
+                    <div class="imagen-pokemon">
+                        <img src="img/pikachu.png" alt="Pikachu">
+                    </div>
+                    <span class="tipo tipo-electrico">ELÉCTRICO</span>
+                    <h3 class="nombrePokemon">Pikachu</h3>
+                    <p>Un Pokémon eléctrico lleno de energía.</p>
+                </article>
+
+                <article class="tarjeta pokemon">
+                    <div class="imagen-pokemon">
+                        <img src="img/charmander.png" alt="Charmander">
+                    </div>
+                    <span class="tipo tipo-fuego">FUEGO</span>
+                    <h3 class="nombrePokemon">Charmander</h3>
+                    <p>Su cola refleja su energía vital.</p>
+                </article>
+
+                <article class="tarjeta pokemon">
+                    <div class="imagen-pokemon">
+                        <img src="img/squirtle.png" alt="Squirtle">
+                    </div>
+                    <span class="tipo tipo-agua">AGUA</span>
+                    <h3 class="nombrePokemon">Squirtle</h3>
+                    <p>Un Pokémon acuático con caparazón.</p>
+                </article>
+            </div>
+
+            <button id="btnClase" class="boton boton-azul">
+                Cambiar estilo de las tarjetas
+            </button>
+
+            <p id="estadoClase" class="resultado">
+                Tu equipo está listo.
+            </p>
+        </section>
+
+        <!-- SELECTOR 3: getElementsByTagName() -->
+        <section class="seccion" id="etiqueta">
+            <div class="titulo-seccion">
+                <span class="numero">03</span>
+                <div>
+                    <h2>Registro de Pokémon</h2>
+                    <p>Selector getElementsByTagName()</p>
+                </div>
+            </div>
+
+            <p class="introduccion">
+                Modifica todos los encabezados h3 de esta sección
+                mediante un solo selector.
+            </p>
+
+            <div class="registro">
+                <article class="fila-registro">
+                    <img src="img/pikachu.png" alt="Pikachu">
+                    <div>
+                        <h3 class="encabezadoPokemon">Pikachu</h3>
+                        <p>Tipo eléctrico</p>
+                    </div>
+                    <span class="registro-numero">#025</span>
+                </article>
+
+                <article class="fila-registro">
+                    <img src="img/bulbasaur.png" alt="Bulbasaur">
+                    <div>
+                        <h3 class="encabezadoPokemon">Bulbasaur</h3>
+                        <p>Tipo planta y veneno</p>
+                    </div>
+                    <span class="registro-numero">#001</span>
+                </article>
+
+                <article class="fila-registro">
+                    <img src="img/squirtle.png" alt="Squirtle">
+                    <div>
+                        <h3 class="encabezadoPokemon">Squirtle</h3>
+                        <p>Tipo agua</p>
+                    </div>
+                    <span class="registro-numero">#007</span>
+                </article>
+            </div>
+
+            <button id="btnEtiqueta" class="boton boton-azul">
+                Cambiar todos los encabezados
+            </button>
+
+            <p id="estadoEtiqueta" class="resultado">
+                Registro de Pokémon sin modificar.
+            </p>
+        </section>
+
+        <!-- SELECTOR 4: getElementsByName() -->
+        <section class="seccion" id="nombre">
+            <div class="titulo-seccion">
+                <span class="numero">04</span>
+                <div>
+                    <h2>Preferencias del entrenador</h2>
+                    <p>Selector getElementsByName()</p>
+                </div>
+            </div>
+
+            <p class="introduccion">
+                Selecciona tu tipo Pokémon favorito y confirma
+                tu elección.
+            </p>
+
+            <form id="formularioPokemon" class="formulario">
+                <fieldset>
+                    <legend>¿Qué tipo prefieres?</legend>
+
+                    <label class="opcion">
+                        <input type="radio" name="tipoPokemon"
+                               value="Agua">
+                        <span class="punto punto-agua"></span>
+                        Agua
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="tipoPokemon"
+                               value="Fuego">
+                        <span class="punto punto-fuego"></span>
+                        Fuego
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="tipoPokemon"
+                               value="Planta">
+                        <span class="punto punto-planta"></span>
+                        Planta
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="tipoPokemon"
+                               value="Eléctrico">
+                        <span class="punto punto-electrico"></span>
+                        Eléctrico
+                    </label>
+                </fieldset>
+
+                <button type="submit" class="boton boton-rojo">
+                    Confirmar elección
+                </button>
+
+                <p id="resultadoTipo" class="resultado" aria-live="polite">
+                    Tu elección aparecerá aquí.
+                </p>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-pokeball" aria-hidden="true"></div>
+        <p>MATERIA: PROGRAMACIÓN WEB I</p>
+        <p class="footer-subtitulo">
+            Leonardo Méndez Cruz
+        </p>
+    </footer>
+
+</body>
+</html>

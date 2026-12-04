@@ -1,0 +1,734 @@
+
+/* ===================================
+   ESTILO GENERAL
+=================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #edf1f8;
+    color: #263247;
+    line-height: 1.6;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid #f5bd35;
+    outline-offset: 3px;
+}
+
+/* ===================================
+   ENCABEZADO Y PORTADA
+=================================== */
+
+.encabezado {
+    color: white;
+    background: #203d70;
+    border-bottom: 6px solid #e5aa2e;
+}
+
+.barra-superior {
+    min-height: 42px;
+    padding: 10px 6%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #182d53;
+    font-size: 0.76rem;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.indicador {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #f4c543;
+    box-shadow: 0 0 8px #f4c543;
+}
+
+.version {
+    margin-left: auto;
+    color: #bfcde7;
+}
+
+.portada {
+    max-width: 1100px;
+    margin: auto;
+    padding: 55px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.portada-texto {
+    max-width: 650px;
+}
+
+.etiqueta {
+    color: #f5c34a;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.portada h1 {
+    margin: 5px 0 12px;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.1;
+}
+
+.portada-texto > p:not(.etiqueta) {
+    max-width: 530px;
+    color: #d9e3f6;
+}
+
+.pokeball-decorativa {
+    position: relative;
+    flex-shrink: 0;
+    width: 150px;
+    height: 150px;
+    border: 9px solid #172b4c;
+    border-radius: 50%;
+    background: linear-gradient(
+        to bottom,
+        #ef5350 0%,
+        #ef5350 46%,
+        #172b4c 46%,
+        #172b4c 54%,
+        #ffffff 54%,
+        #ffffff 100%
+    );
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.centro-pokeball {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 43px;
+    height: 43px;
+    transform: translate(-50%, -50%);
+    border: 8px solid #172b4c;
+    border-radius: 50%;
+    background: #ffffff;
+}
+
+.navegacion {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 16px;
+    background: #172d52;
+}
+
+.navegacion a {
+    padding: 8px 14px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.navegacion a:hover {
+    background: #34558b;
+}
+
+/* ===================================
+   CONTENIDO PRINCIPAL
+=================================== */
+
+.contenedor {
+    width: min(1000px, 92%);
+    margin: 35px auto;
+}
+
+.seccion {
+    margin-bottom: 28px;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #dce3ef;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(27, 47, 82, 0.06);
+    scroll-margin-top: 20px;
+}
+
+.titulo-seccion {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.titulo-seccion h2 {
+    margin: 0;
+    color: #203d70;
+    font-size: 1.45rem;
+}
+
+.titulo-seccion p {
+    margin: 3px 0 0;
+    color: #77839a;
+    font-size: 0.88rem;
+}
+
+.numero {
+    display: grid;
+    place-items: center;
+    width: 49px;
+    height: 49px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    color: #203d70;
+    background: #f7ca55;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.introduccion {
+    color: #66738a;
+    margin: 0 0 20px;
+}
+
+.panel {
+    padding: 20px;
+    background: #f4f7fc;
+    border: 1px solid #e0e6f1;
+    border-radius: 9px;
+}
+
+/* ===================================
+   BOTONES
+=================================== */
+
+.boton {
+    display: inline-block;
+    padding: 11px 17px;
+    border: none;
+    border-radius: 6px;
+    background: #e8ad32;
+    color: #263247;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background: #f5c44e;
+}
+
+.boton-amarillo {
+    margin-top: 10px;
+}
+
+.boton-azul {
+    color: white;
+    background: #315997;
+}
+
+.boton-azul:hover {
+    background: #244579;
+}
+
+.boton-rojo {
+    color: white;
+    background: #d84444;
+}
+
+.boton-rojo:hover {
+    background: #b92e35;
+}
+
+/* ===================================
+   TARJETAS POKÉMON
+=================================== */
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 22px 0;
+}
+
+.tarjeta {
+    overflow: hidden;
+    padding: 15px;
+    text-align: center;
+    background: white;
+    border: 1px solid #dce3ef;
+    border-radius: 10px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.imagen-pokemon {
+    display: grid;
+    place-items: center;
+    height: 150px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    background: #f1f4fa;
+}
+
+.imagen-pokemon img {
+    width: 125px;
+    height: 125px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.tipo {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    letter-spacing: 0.7px;
+}
+
+.tipo-electrico {
+    color: #725200;
+    background: #ffe78a;
+}
+
+.tipo-fuego {
+    color: #a12e24;
+    background: #ffddd2;
+}
+
+.tipo-agua {
+    color: #215b9e;
+    background: #d7eaff;
+}
+
+.tarjeta h3 {
+    margin: 12px 0 5px;
+    color: #203d70;
+}
+
+.tarjeta p {
+    margin: 0;
+    color: #6c788c;
+    font-size: 0.88rem;
+}
+
+/* Clase aplicada por JavaScript */
+.tarjeta-destacada {
+    background: #fff4cf;
+    border: 2px solid #e6aa2c;
+    transform: translateY(-4px);
+}
+
+/* ===================================
+   REGISTRO DE POKÉMON
+=================================== */
+
+.registro {
+    margin: 20px 0;
+    border: 1px solid #e0e6f1;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.fila-registro {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 12px 18px;
+    border-bottom: 1px solid #e4e9f2;
+}
+
+.fila-registro:last-child {
+    border-bottom: none;
+}
+
+.fila-registro img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.fila-registro h3 {
+    margin: 0;
+    color: #203d70;
+}
+
+.fila-registro p {
+    margin: 3px 0 0;
+    color: #758197;
+    font-size: 0.88rem;
+}
+
+.registro-numero {
+    margin-left: auto;
+    color: #8691a4;
+    font-weight: bold;
+}
+
+/* Clase aplicada por JavaScript */
+.encabezado-destacado {
+    color: #d84444 !important;
+    text-decoration: underline;
+    text-decoration-color: #e8ad32;
+    text-underline-offset: 5px;
+}
+
+/* ===================================
+   FORMULARIO
+=================================== */
+
+.formulario {
+    padding: 22px;
+    background: #f4f7fc;
+    border: 1px solid #e0e6f1;
+    border-radius: 9px;
+}
+
+fieldset {
+    padding: 18px;
+    margin: 0 0 20px;
+    border: 1px solid #cfd9e9;
+    border-radius: 8px;
+}
+
+legend {
+    padding: 0 8px;
+    color: #203d70;
+    font-weight: bold;
+}
+
+.opcion {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px;
+    margin: 5px 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.opcion:hover {
+    background: #e7edf8;
+}
+
+.opcion input {
+    accent-color: #315997;
+}
+
+.punto {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.punto-agua {
+    background: #4b9ce2;
+}
+
+.punto-fuego {
+    background: #ed6b4e;
+}
+
+.punto-planta {
+    background: #55a56a;
+}
+
+.punto-electrico {
+    background: #e8b62f;
+}
+
+.resultado {
+    margin: 15px 0 0;
+    color: #315997;
+    font-weight: bold;
+}
+
+/* ===================================
+   PIE DE PÁGINA
+=================================== */
+
+footer {
+    padding: 28px 16px;
+    text-align: center;
+    color: #d9e3f6;
+    background: #182d53;
+}
+
+.footer-pokeball {
+    position: relative;
+    width: 44px;
+    height: 44px;
+    margin: 0 auto 12px;
+    border: 3px solid #173b65;
+    border-radius: 50%;
+    background: linear-gradient(
+        to bottom,
+        #ef454b 0%,
+        #ef454b 44%,
+        #173b65 44%,
+        #173b65 56%,
+        #ffffff 56%,
+        #ffffff 100%
+    );
+}
+
+.footer-pokeball::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    transform: translate(-50%, -50%);
+    border: 3px solid #173b65;
+    border-radius: 50%;
+    background: #ffffff;
+}
+
+
+footer p {
+    margin: 5px 0;
+    font-size: 0.86rem;
+}
+
+.footer-subtitulo {
+    color: #9fb2d4;
+}
+
+/* ===================================
+   DISEÑO RESPONSIVO
+=================================== */
+
+@media (max-width: 650px) {
+    .portada {
+        padding: 38px 6%;
+    }
+
+    .pokeball-decorativa {
+        width: 85px;
+        height: 85px;
+        border-width: 6px;
+    }
+
+    .centro-pokeball {
+        width: 30px;
+        height: 30px;
+        border-width: 5px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .seccion {
+        padding: 19px;
+    }
+
+    .titulo-seccion h2 {
+        font-size: 1.15rem;
+    }
+
+    .navegacion a {
+        font-size: 0.8rem;
+        padding: 7px 9px;
+    }
+}
+
+@media (max-width: 400px) {
+    .portada {
+        align-items: flex-start;
+    }
+
+    .pokeball-decorativa {
+        width: 58px;
+        height: 58px;
+    }
+
+    .centro-pokeball {
+        width: 24px;
+        height: 24px;
+    }
+
+    .version {
+        font-size: 0.65rem;
+    }
+}
+
+/* ESTILO INSPIRADO EN EL ANIME DE POKÉMON */
+
+/* Fondo más luminoso */
+body {
+    background: #eaf6ff;
+    color: #26384f;
+}
+
+/* Encabezado azul cielo */
+.encabezado {
+    background: linear-gradient(135deg, #2879c7, #58b5ed);
+    border-bottom: 6px solid #ffcf45;
+}
+
+.barra-superior {
+    background: #205b9a;
+}
+
+.etiqueta {
+    color: #ffe36a;
+}
+
+.portada h1 {
+    text-shadow: 2px 3px 0 rgba(20, 64, 115, 0.25);
+}
+
+.portada-texto > p:not(.etiqueta) {
+    color: #f2f9ff;
+}
+
+/* Navegación */
+.navegacion {
+    background: #174b83;
+}
+
+.navegacion a {
+    border-radius: 20px;
+    transition: background-color .2s, transform .2s;
+}
+
+.navegacion a:hover {
+    background: #367fc0;
+    transform: translateY(-2px);
+}
+
+/* Secciones */
+.seccion {
+    border: 2px solid #d1e8fa;
+    border-radius: 18px;
+    box-shadow: 0 6px 0 rgba(50, 123, 185, 0.08);
+}
+
+.titulo-seccion h2 {
+    color: #205b9a;
+}
+
+.numero {
+    border-radius: 50%;
+    background: #ffda57;
+    box-shadow: 0 3px 0 #e9b92d;
+}
+
+/* Tarjetas estilo anime */
+.tarjeta {
+    border: 2px solid #d7e9f7;
+    border-radius: 16px;
+    box-shadow: 0 4px 0 #dcebf7;
+}
+
+.imagen-pokemon {
+    background: linear-gradient(145deg, #f3faff, #dcefff);
+    border-radius: 12px;
+}
+
+.tarjeta h3,
+.fila-registro h3 {
+    color: #205b9a;
+}
+
+.tarjeta-destacada {
+    background: #fff5c9;
+    border-color: #ffc83d;
+    box-shadow: 0 5px 0 #f0d36f;
+}
+
+/* Botones más llamativos */
+.boton {
+    border-radius: 24px;
+    box-shadow: 0 3px 0 rgba(30, 50, 80, 0.15);
+}
+
+.boton-amarillo {
+    background: #ffcf45;
+    color: #493a17;
+}
+
+.boton-azul {
+    background: #2879c7;
+}
+
+.boton-rojo {
+    background: #e94b50;
+}
+
+/* Registro */
+.registro {
+    border-radius: 14px;
+    border-color: #d1e5f6;
+}
+
+.fila-registro {
+    background: #fff;
+}
+
+.fila-registro:nth-child(even) {
+    background: #f3f9ff;
+}
+
+.encabezado-destacado {
+    color: #e44850 !important;
+}
+
+/* Formulario */
+.formulario,
+.panel {
+    background: #f3f9ff;
+    border-color: #d1e5f6;
+    border-radius: 14px;
+}
+
+fieldset {
+    border-color: #c1dcef;
+    border-radius: 12px;
+}
+
+/* Pie de página */
+footer {
+    background: #174b83;
+    border-top: 6px solid #ffcf45;
+}
+
+.footer-subtitulo {
+    color: #d8edff;
+}
+
+/* Ajustes para móviles */
+@media (max-width: 650px) {
+    .seccion {
+        border-radius: 14px;
+    }
+
+    .tarjeta {
+        border-radius: 14px;
+    }
+}

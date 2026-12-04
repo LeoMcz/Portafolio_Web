@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <script>
+    (function () {
+        const temaGuardado = localStorage.getItem("temaPortfolio");
+
+        if (temaGuardado === "oscuro") {
+            document.documentElement.classList.add("dark-mode");
+        }
+    })();
+    (function () {
+        const temaGuardado = localStorage.getItem("temaPortfolio");
+
+        document.documentElement.classList.toggle(
+            "dark-mode",
+            temaGuardado === "oscuro"
+        );
+    })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Perfil profesional de Nicolás Fernández Rojas, Ingeniero de Sistemas y Desarrollador Full Stack.">
+
+    <title>Sobre mí | Nicolás Fernández</title>
+
+    <!-- Bootstrap local -->
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         1. NAVEGACIÓN PRINCIPAL
+    ====================================== -->
+
+    <header class="main-header">
+
+        <nav class="navbar navbar-expand-lg portfolio-navbar">
+
+            <div class="container">
+
+                <a class="navbar-brand brand-logo" href="index.html">
+                    <span class="brand-icon">&lt;/&gt;</span>
+                    NF. PORTFOLIO
+                </a>
+
+                <button class="navbar-toggler menu-toggle"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Abrir navegación">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse"
+                    id="menuPrincipal">
+
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                Inicio
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active"
+                                href="perfil.html"
+                                aria-current="page">
+                                Sobre mí
+                            </a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+
+                            <a class="nav-link dropdown-toggle"
+                                href="#"
+                                role="button"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Trayectoria
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+                                <li>
+                                    <a class="dropdown-item"
+                                        href="experiencia.html">
+                                        Experiencia laboral
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item"
+                                        href="formacion.html">
+                                        Formación académica
+                                    </a>
+                                </li>
+
+                            </ul>
+
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="proyectos.html">
+                                Proyectos
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="referencias.html">
+                                Referencias
+                            </a>
+                        </li>
+                        <li class="nav-item theme-toggle-item">
+                            <button type="button" id="themeToggle" class="theme-toggle"
+                                    aria-label="Activar modo oscuro" title="Cambiar tema">
+
+                                <img src="img/luna.png" class="theme-icon-light" alt="Modo claro">
+                                <img src="img/sol.png" class="theme-icon-dark" alt="Modo oscuro">
+
+                            </button>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- =====================================
+             2. ENCABEZADO DEL PERFIL
+        ====================================== -->
+
+        <section class="profile-header container">
+
+            <div class="profile-heading">
+
+                <span class="profile-label">
+                    CONOCE MÁS SOBRE MÍ
+                </span>
+
+                <h1 class="profile-title">
+                    Detrás del
+                    <span>código</span>
+                </h1>
+                <br>
+                <p>
+                    Conoce mi experiencia, habilidades y las
+                    herramientas que utilizo para transformar
+                    ideas en soluciones tecnológicas.
+                </p>
+
+            </div>
+
+            <div class="profile-decoration">
+                <img src="img/habilidades.png" alt="Ilustración de desarrollo y programación">
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             3. DESCRIPCIÓN PROFESIONAL
+        ====================================== -->
+
+        <section class="container profile-about">
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-7">
+
+                    <div class="profile-about-card">
+
+                        <span class="section-label">
+                            MI PERFIL
+                        </span>
+
+                        <h2>
+                            Más que escribir código,
+                            <span>construyo soluciones.</span>
+                        </h2>
+
+                        <p>
+
+                            Soy Ingeniero de Sistemas especializado
+                            en el desarrollo de aplicaciones web y
+                            gestión de bases de datos. Mi trabajo
+                            consiste en transformar necesidades
+                            empresariales en soluciones digitales
+                            funcionales y eficientes.
+
+                        </p>
+
+                        <p>
+
+                            Durante mis ocho años de experiencia
+                            profesional he participado en proyectos
+                            de diferentes características, trabajando
+                            tanto en el desarrollo de interfaces como
+                            en la lógica del servidor y la administración
+                            de información.
+
+                        </p>
+
+                        <p>
+
+                            Me considero una persona comprometida
+                            con la calidad del trabajo, el aprendizaje
+                            continuo y la búsqueda de nuevas formas
+                            de aprovechar la tecnología.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-5">
+
+                    <div class="profile-quote-card">
+
+                        <span class="quote-symbol">“</span>
+
+                        <h3>
+                            La tecnología tiene sentido cuando
+                            resuelve problemas reales.
+                        </h3>
+
+                        <div class="quote-decoration">
+                            — Mi filosofía profesional
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             4. HABILIDADES TÉCNICAS
+        ====================================== -->
+
+        <section class="container technical-skills-section">
+
+            <div class="skills-heading">
+
+                <span class="section-label">
+                    CONOCIMIENTOS
+                </span>
+
+                <h2 class="section-title">
+                    Mis habilidades
+                    <span>técnicas</span>
+                </h2>
+
+                <p>
+                    Áreas en las que he desarrollado conocimientos
+                    y experiencia durante mi trayectoria profesional.
+                </p>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <!-- Frontend -->
+
+                <div class="col-lg-6">
+
+                    <div class="skill-progress-card skill-yellow" data-progress="90">
+
+                        <div class="skill-card-heading">
+
+                            <h3>Desarrollo Frontend</h3>
+
+                            <span class="skill-percentage">
+                                0%
+                            </span>
+
+                        </div>
+
+                        <p>
+                            Creación de interfaces web adaptables,
+                            funcionales y orientadas al usuario.
+                        </p>
+
+                        <div class="progress brutal-progress"
+                            role="progressbar"
+                            aria-label="Desarrollo Frontend"
+                            aria-valuenow="90"
+                            aria-valuemin="0"
+                            aria-valuemax="100">
+
+                            <div class="progress-bar"
+                                style="width: 0%">
+                            </div>
+
+                        </div>
+
+                        <div class="skill-level">
+                            Haz click para ver el nivel
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Backend -->
+
+                <div class="col-lg-6">
+
+                    <div class="skill-progress-card skill-cyan" data-progress="85">
+
+                        <div class="skill-card-heading">
+
+                            <h3>Desarrollo Backend</h3>
+
+                            <span class="skill-percentage">
+                                0%
+                            </span>
+
+                        </div>
+
+                        <p>
+                            Desarrollo de lógica de negocio,
+                            procesamiento de información y servicios.
+                        </p>
+
+                        <div class="progress brutal-progress"
+                            role="progressbar"
+                            aria-label="Desarrollo Backend"
+                            aria-valuenow="85"
+                            aria-valuemin="0"
+                            aria-valuemax="100">
+
+                            <div class="progress-bar"
+                                style="width: 0%">
+                            </div>
+
+                        </div>
+
+                        <div class="skill-level">
+                            Haz click para ver el nivel
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Bases de datos -->
+
+                <div class="col-lg-6">
+
+                    <div class="skill-progress-card skill-pink" data-progress="90">
+
+                        <div class="skill-card-heading">
+
+                            <h3>Bases de datos</h3>
+
+                            <span class="skill-percentage">
+                                0%
+                            </span>
+
+                        </div>
+
+                        <p>
+                            Diseño, administración y optimización
+                            de bases de datos relacionales.
+                        </p>
+
+                        <div class="progress brutal-progress"
+                            role="progressbar"
+                            aria-label="Bases de datos"
+                            aria-valuenow="90"
+                            aria-valuemin="0"
+                            aria-valuemax="100">
+
+                            <div class="progress-bar"
+                                style="width: 0%">
+                            </div>
+
+                        </div>
+
+                        <div class="skill-level">
+                            Haz click para ver el nivel
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Diseño de interfaces -->
+
+                <div class="col-lg-6">
+
+                    <div class="skill-progress-card skill-green" data-progress="80">
+
+                        <div class="skill-card-heading">
+
+                            <h3>Diseño de interfaces</h3>
+
+                            <span class="skill-percentage">
+                                0%
+                            </span>
+
+                        </div>
+
+                        <p>
+                            Organización visual, experiencia de usuario
+                            y diseño adaptable.
+                        </p>
+
+                        <div class="progress brutal-progress"
+                            role="progressbar"
+                            aria-label="Diseño de interfaces"
+                            aria-valuenow="80"
+                            aria-valuemin="0"
+                            aria-valuemax="100">
+
+                            <div class="progress-bar"
+                                style="width: 0%">
+                            </div>
+
+                        </div>
+
+                        <div class="skill-level">
+                            Haz click para ver el nivel
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Integración de APIs -->
+
+                <div class="col-lg-6">
+
+                    <div class="skill-progress-card skill-violet" data-progress="85">
+
+                        <div class="skill-card-heading">
+
+                            <h3>Integración de APIs</h3>
+
+                            <span class="skill-percentage">
+                                0%
+                            </span>
+
+                        </div>
+
+                        <p>
+                            Conexión de aplicaciones con servicios
+                            externos e intercambio de información.
+                        </p>
+
+                        <div class="progress brutal-progress"
+                            role="progressbar"
+                            aria-label="Integración de APIs"
+                            aria-valuenow="85"
+                            aria-valuemin="0"
+                            aria-valuemax="100">
+
+                            <div class="progress-bar"
+                                style="width: 0%">
+                            </div>
+
+                        </div>
+
+                        <div class="skill-level">
+                            Haz click para ver el nivel
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Control de versiones -->
+
+                <div class="col-lg-6">
+
+                    <div class="skill-progress-card skill-yellow" data-progress="80">
+
+                        <div class="skill-card-heading">
+
+                            <h3>Control de versiones</h3>
+
+                            <span class="skill-percentage">
+                                0%
+                            </span>
+
+                        </div>
+
+                        <p>
+                            Gestión de cambios, repositorios
+                            y colaboración mediante Git.
+                        </p>
+
+                        <div class="progress brutal-progress"
+                            role="progressbar"
+                            aria-label="Control de versiones"
+                            aria-valuenow="80"
+                            aria-valuemin="0"
+                            aria-valuemax="100">
+
+                            <div class="progress-bar"
+                                style="width: 0%">
+                            </div>
+
+                        </div>
+
+                        <div class="skill-level">
+                            Haz click para ver el nivel
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             5. HABILIDADES PERSONALES
+        ====================================== -->
+
+        <section class="container personal-skills-section">
+
+            <div class="personal-skills-panel">
+
+                <div class="personal-skills-heading">
+
+                    <span class="section-label">
+                        MI FORMA DE TRABAJAR
+                    </span>
+
+                    <h2>
+                        Habilidades
+                        <span>personales</span>
+                    </h2>
+
+                    <p>
+                        Además de los conocimientos técnicos,
+                        considero importantes las habilidades
+                        que permiten desarrollar buenos proyectos
+                        en equipo.
+                    </p>
+
+                </div>
+
+
+                <div class="personal-tags">
+
+                    <span class="personal-tag">
+                        🤝 Trabajo en equipo
+                    </span>
+
+                    <span class="personal-tag">
+                        🧠 Pensamiento analítico
+                    </span>
+
+                    <span class="personal-tag">
+                        💡 Resolución de problemas
+                    </span>
+
+                    <span class="personal-tag">
+                        💬 Comunicación efectiva
+                    </span>
+
+                    <span class="personal-tag">
+                        🔄 Adaptabilidad
+                    </span>
+
+                    <span class="personal-tag">
+                        ⏱️ Gestión del tiempo
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             6. TECNOLOGÍAS Y HERRAMIENTAS
+        ====================================== -->
+
+        <section class="container technologies-section">
+
+            <div class="technologies-heading">
+
+                <span class="section-label">
+                    HERRAMIENTAS DE TRABAJO
+                </span>
+
+                <h2 class="section-title">
+                    Tecnologías que
+                    <span>utilizo</span>
+                </h2>
+
+                <p>
+                    Algunas de las herramientas y tecnologías
+                    que forman parte de mi trabajo diario.
+                </p>
+
+            </div>
+
+
+            <div class="technology-grid">
+
+                <div class="technology-item technology-yellow">
+                    <span>HTML5</span>
+                </div>
+
+                <div class="technology-item technology-cyan">
+                    <span>CSS3</span>
+                </div>
+
+                <div class="technology-item technology-pink">
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="technology-item technology-green">
+                    <span>PHP</span>
+                </div>
+
+                <div class="technology-item technology-violet">
+                    <span>MySQL</span>
+                </div>
+
+                <div class="technology-item technology-yellow">
+                    <span>Bootstrap</span>
+                </div>
+
+                <div class="technology-item technology-cyan">
+                    <span>Git</span>
+                </div>
+
+                <div class="technology-item technology-pink">
+                    <span>Node.js</span>
+                </div>
+
+                <div class="technology-item technology-green">
+                    <span>React</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================
+         7. PIE DE PÁGINA
+    ====================================== -->
+
+    <footer class="portfolio-footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="footer-logo">
+                NF. PORTFOLIO
+            </a>
+
+            <p>
+                Nicolás Fernández Rojas |
+                Ingeniero de Sistemas
+            </p>
+
+            <p class="footer-copyright">
+                &copy; Programación Web I - Leonardo Méndez Cruz
+            </p>
+
+        </div>
+
+    </footer>
+
+    <button id="btnVolverArriba" class="back-to-top" 
+        aria-label="Volver arriba" title="Volver arriba">
+    ↑
+    </button>
+
+    <!-- Bootstrap local -->
+    <script src="bootstrap/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript propio -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

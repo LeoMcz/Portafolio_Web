@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorando el universo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Explorando el universo</h1>
+        <p>Descubre los misterios del espacio y sus maravillas.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Bienvenido al espacio</h2>
+            <p>
+                El universo contiene millones de galaxias, estrellas y planetas.
+                Nuestro sistema solar es solamente una pequeña parte de él.
+            </p>
+        </section>
+
+        <section>
+            <h2>Planetas del sistema solar</h2>
+
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <h3>Marte</h3>
+                    <p class="informacion">
+                        Marte es conocido como el planeta rojo debido al color
+                        de su superficie.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Júpiter</h3>
+                    <p class="informacion">
+                        Júpiter es el planeta más grande del sistema solar.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Saturno</h3>
+                    <p class="informacion">
+                        Saturno es famoso por sus impresionantes anillos.
+                    </p>
+                </article>
+            </div>
+
+            <button onclick="cambiarInformacion()">
+                Cambiar información de los planetas
+            </button>
+        </section>
+
+        <section>
+            <h2>Datos curiosos</h2>
+
+            <p class="dato">La Tierra tiene un satélite natural: la Luna.</p>
+            <p class="dato">El Sol es una estrella.</p>
+            <p class="dato">En el espacio existen galaxias de diferentes tamaños.</p>
+
+            <button onclick="cambiarDatos()">Mostrar otros datos</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Explorando el universo | Proyecto de JavaScript</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

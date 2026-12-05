@@ -1,0 +1,58 @@
+[href] {
+    background-color: blue;
+    color: azure;
+}
+
+#titulo1 {
+    background-color: darkblue;
+    color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    font-style: oblique;
+    font-weight: lighter;
+}
+
+#Parrafo1 {
+    background-color: turquoise;
+    color: blue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    font-style: oblique;
+    font-weight: lighter;
+}
+
+.titulo2 {
+    background-color: aquamarine;
+    color: crimson;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    font-style: oblique;
+    font-weight: lighter;
+}
+
+.Parrafo2 {
+    background-color: chartreuse;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    font-style: oblique;
+    font-weight: lighter;
+}
+
+#titulo3 {
+    background-color: chocolate;
+    color: blueviolet;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    font-style: oblique;
+    font-weight: lighter;
+}
+
+#Parrafo3 {
+    background-color: burlywood;
+    color: cornflowerblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    font-style: oblique;
+    font-weight: lighter;
+}

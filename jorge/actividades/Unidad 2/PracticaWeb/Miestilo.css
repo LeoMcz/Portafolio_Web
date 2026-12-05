@@ -1,0 +1,18 @@
+h2 {
+    color: tomato;
+    background-color: yellow;
+}
+
+#Parrafo {
+    color: violet;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    /*tamaño de texto*/
+    font-style: italic;
+    font-weight: lighter;
+}
+
+span {
+    color: darkblue;
+    background-color: burlywood;
+}

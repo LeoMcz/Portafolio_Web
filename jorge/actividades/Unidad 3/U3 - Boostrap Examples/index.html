@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mi álbum - Bootstrap</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    Mi álbum
+                </a>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Mostrar menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">
+                                Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#presentacion">
+                                Presentación
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#galeria">
+                                Galería
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#informacion">
+                                Información
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="container text-center py-5" id="presentacion">
+            <h1 class="display-4">
+                Bienvenido a mi página
+            </h1>
+            <p class="lead text-body-secondary">
+                Este espacio está dedicado a compartir imágenes,
+                información y contenido sobre un tema de elección personal
+            </p>
+            <p>
+                <a href="#galeria" class="btn btn-primary my-2">
+                    Explorar videojuegos
+                </a>
+                <a href="#informacion" class="btn btn-secondary my-2">
+                    Breve Explicacion
+                </a>
+            </p>
+        </div>
+        <div class="container pb-5" id="informacion">
+            <div class="row">
+                <div class="col-md-8">
+                    <h2>Sobre esta página - El mundo de los videojuegos: entretenimiento y tecnología</h2>
+                    <p>
+                      Los videojuegos se han convertido en una de las formas de entretenimiento más populares del mundo.
+                    </p>
+                    <p>
+                      Desde los primeros juegos con gráficos sencillos hasta las experiencias actuales con mundos abiertos y gráficos realistas, la industria ha evolucionado gracias a los avances tecnológicos y la creatividad de sus desarrolladores.
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <h3>¿Cómo han evolucionado los videojuegos?</h3>
+                    <p>
+                      Los videojuegos comenzaron con propuestas sencillas que ofrecían desafíos basados en reflejos, habilidad y puntuación. Con el paso del tiempo, las mejoras en el hardware y el software permitieron crear historias más complejas, personajes detallados y mundos virtuales cada vez más amplios.
+                    </p>
+                    <a href="#galeria" class="btn btn-outline-dark">
+                        Ver contenido
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="bg-body-tertiary py-5" id="galeria">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2>Mi galería</h2>
+                    <p class="text-body-secondary">
+                        Descubre los diferentes temas dentro del mundo de los videojuegos.
+                    </p>
+                </div>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="juegos_antiguos.jpg"
+                                class="card-img-top"
+                                alt="Descripción de la imagen 1">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    1. Videojuegos clásicos
+                                </h5>
+                                <p class="card-text">
+                                  Los juegos clásicos marcaron los primeros grandes pasos de la industria y demostraron que mecánicas sencillas podían convertirse en experiencias muy entretenidas.
+                                </p>
+                                <a href="#" class="btn btn-outline-primary">
+                                    Ver más
+                                </a>
+                            </div>
+                            <div class="card-footer text-body-secondary">
+                                Categoría 1
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="consolas.jpg"
+                                class="card-img-top"
+                                alt="Descripción de la imagen 2">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    2. Las consolas
+                                </h5>
+                                <p class="card-text">
+                                  Las consolas permiten disfrutar de videojuegos desde casa o en formato portátil. Cada generación introduce mejoras en rendimiento, gráficos y funciones.
+                                </p>
+                                <a href="#" class="btn btn-outline-primary">
+                                    Ver más
+                                </a>
+                            </div>
+                            <div class="card-footer text-body-secondary">
+                                Categoría 2
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="computadora.jpg"
+                                class="card-img-top"
+                                alt="Descripción de la imagen 3">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    3. Gaming en PC
+                                </h5>
+                                <p class="card-text">
+                                  Las computadoras permiten personalizar componentes, ajustar configuraciones gráficas y utilizar una gran variedad de videojuegos y herramientas.
+                                </p>
+                                <a href="#" class="btn btn-outline-primary">
+                                    Ver más
+                                </a>
+                            </div>
+                            <div class="card-footer text-body-secondary">
+                                Categoría 3
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="mundo_abierto.jpg"
+                                class="card-img-top"
+                                alt="Descripción de la imagen 4">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    4. Juegos de mundo abierto
+                                </h5>
+                                <p class="card-text">
+                                  Estos videojuegos ofrecen libertad para explorar escenarios, completar misiones y descubrir secretos sin seguir necesariamente un camino único.
+                                </p>
+                                <a href="#" class="btn btn-outline-primary">
+                                    Ver más
+                                </a>
+                            </div>
+                            <div class="card-footer text-body-secondary">
+                                Categoría 4
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="deportivos.jpg"
+                                class="card-img-top"
+                                alt="Descripción de la imagen 5">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    5. Videojuegos deportivos
+                                </h5>
+                                <p class="card-text">
+                                  Recrean deportes como fútbol, baloncesto y automovilismo, permitiendo competir contra la computadora o contra otros jugadores.
+                                </p>
+                                <a href="#" class="btn btn-outline-primary">
+                                    Ver más
+                                </a>
+                            </div>
+                            <div class="card-footer text-body-secondary">
+                                Categoría 5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="exploracion.jpg"
+                                class="card-img-top"
+                                alt="Descripción de la imagen 6">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    6. Aventuras y exploración
+                                </h5>
+                                <p class="card-text">
+                                  Los juegos de aventura combinan exploración, resolución de acertijos, descubrimientos y, en muchos casos, una historia que evoluciona con las decisiones del jugador.
+                                </p>
+                                <a href="#" class="btn btn-outline-primary">
+                                    Ver más
+                                </a>
+                            </div>
+                            <div class="card-footer text-body-secondary">
+                                Categoría 6
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="competitivos.jpg"
+                                class="card-img-top"
+                                alt="Descripción de la imagen 7">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    7. Los deportes electrónicos
+                                </h5>
+                                <p class="card-text">
+                                  Los esports son competiciones organizadas de videojuegos en las que jugadores individuales o equipos se enfrentan siguiendo reglas y formatos específicos.
+                                </p>
+                                <a href="#" class="btn btn-outline-primary">
+                                    Ver más
+                                </a>
+                            </div>
+                            <div class="card-footer text-body-secondary">
+                                Categoría 7
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="realidad_virtual.jpg"
+                                class="card-img-top"
+                                alt="Descripción de la imagen 8">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    8. Realidad virtual
+                                </h5>
+                                <p class="card-text">
+                                  La realidad virtual permite interactuar con entornos digitales mediante visores y controles especiales, creando una experiencia más inmersiva.
+                                </p>
+                                <a href="#" class="btn btn-outline-primary">
+                                    Ver más
+                                </a>
+                            </div>
+                            <div class="card-footer text-body-secondary">
+                                Categoría 8
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="desarrollo.jpg"
+                                class="card-img-top"
+                                alt="Descripción de la imagen 9">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    9. Desarrollo de videojuegos
+                                </h5>
+                                <p class="card-text">
+                                  Crear un videojuego implica combinar programación, diseño visual, sonido, animación y pruebas para construir una experiencia interactiva.
+                                </p>
+                                <a href="#" class="btn btn-outline-primary">
+                                    Ver más
+                                </a>
+                            </div>
+                            <div class="card-footer text-body-secondary">
+                                Categoría 9
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container text-center py-5">
+            <h2>Los videojuegos siguen evolucionando</h2>
+            <p class="text-body-secondary">
+              La industria de los videojuegos continúa transformándose gracias a los avances en gráficos, inteligencia artificial, conectividad y realidad virtual. Estas tecnologías abren nuevas posibilidades para crear experiencias interactivas y acercar a jugadores de diferentes lugares del mundo.
+            </p>
+            <a href="#" class="btn btn-primary">
+                Descubrir más
+            </a>
+        </div>
+    </main>
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8">
+                    <p class="mb-1">
+                        Mi álbum personal (Jorge Alejandro Ochoa Quiroga)
+                    </p>
+                    <p class="text-white-50 mb-0">
+                        Página creada utilizando HTML y Bootstrap.
+                    </p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <a href="#" class="text-white">
+                        Volver al inicio
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/bootstrap.min.js"></script>
+</body>
+</html>

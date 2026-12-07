@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Practica CSS</title>
+    <style>
+        /*reglas CSS aqui*/
+        /*utilizamos SELECTORES*/
+        /*ejemplo selector por nombre de etiqueta*/
+        p{
+            /*reglas a aplicar al elemento p*/
+            color : red;
+            background-color: cornsilk;
+        }
+        ul{
+            background-color: chocolate;
+        }
+        /*selector por identificador (ID)*/
+        #Hermann_Hesse{
+            color:blueviolet;
+            background-color: chartreuse;
+        }
+        #Autor1{
+            color: darkblue;
+            background-color: darkseagreen;
+        }
+        /*ejemplo selector por clase (class)*/
+        .frase8{
+            color: darkcyan;
+            background-color: deepskyblue;
+        }
+        /*ejemplo selector por atributo*/
+        /*
+        [href]{
+            background-color: black;
+        }
+        [href=""]{
+            background-color: azure;
+        }
+        */
+        [href*="tube"]{
+            background-color: brown;
+        }
+        #frase1{
+            color: blanchedalmond;
+            background-color: white;
+        }
+        #frase2{
+            color: cornflowerblue;
+            background-color: turquoise;
+        }
+        #frase3{
+            color: cyan;
+            background-color: slateblue;
+        }
+        .frase4{
+            color: seashell;
+            background-color: tomato;
+        }
+        .frase5{
+            color: black;
+            background-color: orange;
+        }
+        .frase6{
+            color: palegoldenrod;
+            background-color: oldlace;
+        }
+        #leng{
+            color: snow;
+        }
+        #leng1{
+            color: red;
+        }
+        #leng2{
+            color: darkgreen;
+        }
+        #leng3{
+            color: deeppink;
+        }
+        #leng4{
+            color: grey;
+        }
+        .leng5{
+            color: darkred;
+        }
+        .leng6{
+            color: bisque;
+        }
+        .leng7{
+            color: greenyellow;
+        }
+        .leng8{
+            color: indigo;
+        }
+        .leng9{
+            color: lightcyan;
+        }
+    </style>
+</head>
+<body style="background-color: wheat;">
+    <!--practicas con css-->
+    <!--1: atributo style-->
+    <!--2: etiqueta style
+    reglas:
+    color: red;
+    background color: blue;
+    -->
+    <h2 style="color: cadetblue; background-color: burlywood;">Formas de incorporar CSS en HTML - Frases Celebres</h2>
+    <p style="color: blue; background-color: aqua;">
+        “Lo esencial es invisible a los ojos.” — Antoine de Saint‑Exupéry
+    </p>
+    <p>
+        “La vida es muy peligrosa. No por las personas que hacen el mal, sino por las que se sientan a ver lo que pasa.” — Albert Einstein 
+    </p>
+    <ul>
+        <li id="Autor1">Antoine de Saint‑Exupéry</li>
+        <li>Albert Einstein</li>
+    </ul>
+    <p id="Hermann_Hesse">
+        “La felicidad es amor, no otra cosa. El que sabe amar es feliz.” — Hermann Hesse
+    </p>
+    <p class="frase8">
+        “La vida es aquello que te va sucediendo mientras te empeñas en hacer otros planes.” — John Lennon 
+    </p>
+    <!--selector por atributo-->
+    <a href="https://www.bing.com/search?q=frases+celebres&cvid=48a0893503b148a98419d09ae5d733b6&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOTIGCAEQLhhAMgYIAhAjGCcyBggDECMYJzIGCAQQIxgnMgYIBRAAGEAyBggGEC4YQDIGCAcQABhAMgYICBAjGCfSAQgyNDA2ajBqOagCB7ACAQ&FORM=ANAB01&DAF0=1&PC=U531">buscar frases en google</a> <br>
+    <a href="https://www.youtube.com">ver videos</a> <br>
+    <a href="" target="_blank">inscribirse</a>
+    <!--agregar 6 frases celebres, selecciionar por id y clases-->
+    <p id="frase1">
+        “La felicidad depende de nosotros mismos.” — Aristóteles
+    </p>
+    <p id="frase2">
+        “Solo sé que no sé nada.” — Sócrates
+    </p>
+    <p id="frase3">
+        “El conocimiento es poder.” — Francis Bacon
+    </p>
+    <p class="frase4">
+        “La imaginación es más importante que el conocimiento.” — Albert Einstein
+    </p>
+    <p class="frase5">
+        “No hay camino para la paz; la paz es el camino.” — Mahatma Gandhi
+    </p>
+    <p class="frase6">
+        “Lo que no te mata te hace más fuerte.” — Friedrich Nietzsche
+    </p>
+    <!--crar una lista de lenguajes de programacion (10), pintar cada lenguaje seleccionando por id y clases-->
+    <ul>
+        <li id="leng">C++</li>
+        <li id="leng1">Ruby</li>
+        <li id="leng2">Java</li>
+        <li id="leng3">Pascal</li>
+        <li id="leng4">Phyton</li>
+        <li class="leng5">C#</li>
+        <li class="leng6">C</li>
+        <li class="leng7">Assembler</li>
+        <li class="leng8">Cobol</li>
+        <li class="leng9">CSS</li>
+    </ul>
+    <center>
+            <img src="../imagenrandom2.jpeg" alt="" width="500">
+    </center>
+</body>
+</html>
